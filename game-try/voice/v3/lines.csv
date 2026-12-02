@@ -1,0 +1,135 @@
+line_id,voice_id,text,fish_text,audio_file
+land.boy.01,60098e44a13341a496ee9b28612f5977,"Dad, where are we?","[curious] Dad, where are we?",land/boy-where-01.mp3
+land.boy.02,60098e44a13341a496ee9b28612f5977,"Dad, where are we now?","[curious] Dad, where are we now?",land/boy-where-02.mp3
+land.boy.03,60098e44a13341a496ee9b28612f5977,"Wow! Dad, where are we?","[excited] Wow! Dad, where are we?",land/boy-where-03.mp3
+land.boy.04,60098e44a13341a496ee9b28612f5977,"We landed! Dad, where are we?","[excited] We landed! Dad, where are we?",land/boy-where-04.mp3
+land.boy.05,60098e44a13341a496ee9b28612f5977,"Dad, where are we this time?","[curious] Dad, where are we this time?",land/boy-where-05.mp3
+land.boy.06,60098e44a13341a496ee9b28612f5977,"Look at that! Dad, where are we?","[excited] Look at that! Dad, where are we?",land/boy-where-06.mp3
+land.boy.07,60098e44a13341a496ee9b28612f5977,"Hey, Dad, where are we?","[curious] Hey, Dad, where are we?",land/boy-where-07.mp3
+land.boy.08,60098e44a13341a496ee9b28612f5977,"Dad, where did we land? Where are we?","[curious] Dad, where did we land? Where are we?",land/boy-where-08.mp3
+01-france.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in France!,[happy] We're in France!,01-france/01-france.land.02.mp3
+02-amsterdam.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in the Netherlands!,[happy] We're in the Netherlands!,02-amsterdam/02-amsterdam.land.02.mp3
+03-taiwan.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Taiwan!,[happy] We're in Taiwan!,03-taiwan/03-taiwan.land.02.mp3
+04-canada.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Canada!,[happy] We're in Canada!,04-canada/04-canada.land.02.mp3
+05-japan.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Japan!,[happy] We're in Japan!,05-japan/05-japan.land.02.mp3
+06-haiti.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Haiti!,[happy] We're in Haiti!,06-haiti/06-haiti.land.02.mp3
+07-india.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in India!,[happy] We're in India!,07-india/07-india.land.02.mp3
+08-singapore.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Singapore!,[happy] We're in Singapore!,08-singapore/08-singapore.land.02.mp3
+09-korea.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Korea!,[happy] We're in Korea!,09-korea/09-korea.land.02.mp3
+10-athens.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Greece!,[happy] We're in Greece!,10-athens/10-athens.land.02.mp3
+11-dubai.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in the United Arab Emirates!,[happy] We're in the United Arab Emirates!,11-dubai/11-dubai.land.02.mp3
+12-nigeria.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Nigeria!,[happy] We're in Nigeria!,12-nigeria/12-nigeria.land.02.mp3
+13-rio-de-janeiro.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Brazil!,[happy] We're in Brazil!,13-rio-de-janeiro/13-rio-de-janeiro.land.02.mp3
+14-denmark.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Denmark!,[happy] We're in Denmark!,14-denmark/14-denmark.land.02.mp3
+15-freeport.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in the Bahamas!,[happy] We're in the Bahamas!,15-freeport/15-freeport.land.02.mp3
+16-lake-titicaca.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Peru!,[happy] We're in Peru!,16-lake-titicaca/16-lake-titicaca.land.02.mp3
+17-iceland.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Iceland!,[happy] We're in Iceland!,17-iceland/17-iceland.land.02.mp3
+18-shanghai.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in China!,[happy] We're in China!,18-shanghai/18-shanghai.land.02.mp3
+19-chile.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Chile!,[happy] We're in Chile!,19-chile/19-chile.land.02.mp3
+20-oslo.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Norway!,[happy] We're in Norway!,20-oslo/20-oslo.land.02.mp3
+21-rome.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Italy!,[happy] We're in Italy!,21-rome/21-rome.land.02.mp3
+22-lisbon.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Portugal!,[happy] We're in Portugal!,22-lisbon/22-lisbon.land.02.mp3
+23-prague.land.02,811060e4f28a411da6e3cd92e0a40a6e,We are in the Czech Republic!,[happy] We are in the Czech Republic!,23-prague/23-prague.land.02.mp3
+24-hungary.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Hungary!,[happy] We're in Hungary!,24-hungary/24-hungary.land.02.mp3
+25-ghana.land.02,811060e4f28a411da6e3cd92e0a40a6e,"We're in Ghana, in Africa!","[happy] We're in Ghana, in Africa!",25-ghana/25-ghana.land.02.mp3
+26-cuba.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Cuba!,[happy] We're in Cuba!,26-cuba/26-cuba.land.02.mp3
+27-mexico.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Mexico!,[happy] We're in Mexico!,27-mexico/27-mexico.land.02.mp3
+28-berlin.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Germany!,[happy] We're in Germany!,28-berlin/28-berlin.land.02.mp3
+29-wellington.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in New Zealand!,[happy] We're in New Zealand!,29-wellington/29-wellington.land.02.mp3
+30-whitby.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in England!,[happy] We're in England!,30-whitby/30-whitby.land.02.mp3
+31-vietnam.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Vietnam!,[happy] We're in Vietnam!,31-vietnam/31-vietnam.land.02.mp3
+32-queensland.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Australia!,[happy] We're in Australia!,32-queensland/32-queensland.land.02.mp3
+33-yemen.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Yemen!,[happy] We're in Yemen!,33-yemen/33-yemen.land.02.mp3
+34-zurich.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Switzerland!,[happy] We're in Switzerland!,34-zurich/34-zurich.land.02.mp3
+35-cook-islands.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in the Cook Islands!,[happy] We're in the Cook Islands!,35-cook-islands/35-cook-islands.land.02.mp3
+36-waterloo.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Belgium!,[happy] We're in Belgium!,36-waterloo/36-waterloo.land.02.mp3
+37-mawlamyine.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Myanmar!,[happy] We're in Myanmar!,37-mawlamyine/37-mawlamyine.land.02.mp3
+38-south-africa.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in South Africa!,[happy] We're in South Africa!,38-south-africa/38-south-africa.land.02.mp3
+39-bangkok.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in Thailand!,[happy] We're in Thailand!,39-bangkok/39-bangkok.land.02.mp3
+40-phoenix.land.02,811060e4f28a411da6e3cd92e0a40a6e,We're in the United States!,[happy] We're in the United States!,40-phoenix/40-phoenix.land.02.mp3
+review.zap.01,9cb0315c0f084aa1befa4f3afe46d23d,You haven't won yet!,[angry] You haven't won yet!,review/review.zap.01.mp3
+review.transfer.01,60098e44a13341a496ee9b28612f5977,Then I'll go inside the drone!,[determined] Then I'll go inside the drone!,review/review.transfer.01.mp3
+review.inside.01,60098e44a13341a496ee9b28612f5977,I am inside the drone now. Time to type!,[excited] I am inside the drone now. Time to type!,review/review.inside.01.mp3
+review.explode.01,9cb0315c0f084aa1befa4f3afe46d23d,"No, no, no! My circuits!","[shouting] No, no, no! My circuits!",review/review.explode.01.mp3
+review.pop.01,60098e44a13341a496ee9b28612f5977,I won! I'm out!,[excited] I won! I'm out!,review/review.pop.01.mp3
+review.rebuild.01,9cb0315c0f084aa1befa4f3afe46d23d,This is not over. I will fix myself!,[angry] This is not over. I will fix myself!,review/review.rebuild.01.mp3
+01-france.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Wrong key, little typist! Keep looking.","[sarcastic] Wrong key, little typist! Keep looking.",01-france/01-france.wrong.01.mp3
+01-france.wrong.02,60098e44a13341a496ee9b28612f5977,Oops. Not that one. I'll find the right key.,[determined] Oops. Not that one. I'll find the right key.,01-france/01-france.wrong.02.mp3
+02-amsterdam.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Oh dear, a wrong key! I could watch this all day.","[sarcastic][chuckling] Oh dear, a wrong key! I could watch this all day.",02-amsterdam/02-amsterdam.wrong.01.mp3
+02-amsterdam.wrong.02,60098e44a13341a496ee9b28612f5977,Hmm. I went too fast. I'll find the right one.,[determined] Hmm. I went too fast. I'll find the right one.,02-amsterdam/02-amsterdam.wrong.02.mp3
+03-taiwan.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Which one could it be?,[sarcastic] Wrong key! Which one could it be?,03-taiwan/03-taiwan.wrong.01.mp3
+03-taiwan.wrong.02,60098e44a13341a496ee9b28612f5977,That's fine. The right key is close.,[determined] That's fine. The right key is close.,03-taiwan/03-taiwan.wrong.02.mp3
+04-canada.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Splash! Wrong key! You're paddling in circles.,[sarcastic][chuckling] Splash! Wrong key! You're paddling in circles.,04-canada/04-canada.wrong.01.mp3
+04-canada.wrong.02,60098e44a13341a496ee9b28612f5977,"Okay, okay. I'll find the right key.","[determined] Okay, okay. I'll find the right key.",04-canada/04-canada.wrong.02.mp3
+05-japan.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong! That key falls like a leaf.,[sarcastic][chuckling] Wrong! That key falls like a leaf.,05-japan/05-japan.wrong.01.mp3
+05-japan.wrong.02,60098e44a13341a496ee9b28612f5977,"I'll breathe, and then find the right key.","[determined] I'll breathe, and then find the right key.",05-japan/05-japan.wrong.02.mp3
+06-haiti.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"You missed! Wrong key, mountain climber.","[sarcastic] You missed! Wrong key, mountain climber.",06-haiti/06-haiti.wrong.01.mp3
+06-haiti.wrong.02,60098e44a13341a496ee9b28612f5977,Not that key. I can find the right one.,[determined] Not that key. I can find the right one.,06-haiti/06-haiti.wrong.02.mp3
+07-india.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"A wrong key! What a shame. Try another, if you dare.","[sarcastic][chuckling] A wrong key! What a shame. Try another, if you dare.",07-india/07-india.wrong.01.mp3
+07-india.wrong.02,60098e44a13341a496ee9b28612f5977,I'll listen again. Then I'll press the right key.,[determined] I'll listen again. Then I'll press the right key.,07-india/07-india.wrong.02.mp3
+08-singapore.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Oh, poor you. Wrong key! Getting hot in here?","[sarcastic][chuckling] Oh, poor you. Wrong key! Getting hot in here?",08-singapore/08-singapore.wrong.01.mp3
+08-singapore.wrong.02,60098e44a13341a496ee9b28612f5977,"Hmm, which finger? Okay. I'll find it.","[determined] Hmm, which finger? Okay. I'll find it.",08-singapore/08-singapore.wrong.02.mp3
+09-korea.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! The palace guards are laughing at you.,[sarcastic][chuckling] Wrong key! The palace guards are laughing at you.,09-korea/09-korea.wrong.01.mp3
+09-korea.wrong.02,60098e44a13341a496ee9b28612f5977,Let them laugh. I'll find the right key.,[determined] Let them laugh. I'll find the right key.,09-korea/09-korea.wrong.02.mp3
+10-athens.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong! Even old stones are faster than you.,[sarcastic] Wrong! Even old stones are faster than you.,10-athens/10-athens.wrong.01.mp3
+10-athens.wrong.02,60098e44a13341a496ee9b28612f5977,I'll go slower and find the right key.,[determined] I'll go slower and find the right key.,10-athens/10-athens.wrong.02.mp3
+11-dubai.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Your typing is blowing away like sand.,[sarcastic][chuckling] Wrong key! Your typing is blowing away like sand.,11-dubai/11-dubai.wrong.01.mp3
+11-dubai.wrong.02,60098e44a13341a496ee9b28612f5977,Okay. Let me find the right key.,[determined] Okay. Let me find the right key.,11-dubai/11-dubai.wrong.02.mp3
+12-nigeria.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"No, no, no! Wrong key.","[sarcastic] No, no, no! Wrong key.",12-nigeria/12-nigeria.wrong.01.mp3
+12-nigeria.wrong.02,60098e44a13341a496ee9b28612f5977,No problem. I'll find the right one.,[determined] No problem. I'll find the right one.,12-nigeria/12-nigeria.wrong.02.mp3
+13-rio-de-janeiro.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"A wrong key! Keep swimming, little fish.","[sarcastic] A wrong key! Keep swimming, little fish.",13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3
+13-rio-de-janeiro.wrong.02,60098e44a13341a496ee9b28612f5977,I'm still swimming. I'll find it.,[determined] I'm still swimming. I'll find it.,13-rio-de-janeiro/13-rio-de-janeiro.wrong.02.mp3
+14-denmark.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key. Your ship is lost at sea!,[sarcastic][chuckling] Wrong key. Your ship is lost at sea!,14-denmark/14-denmark.wrong.01.mp3
+14-denmark.wrong.02,60098e44a13341a496ee9b28612f5977,My ship is fine. I'll find the right key.,[determined] My ship is fine. I'll find the right key.,14-denmark/14-denmark.wrong.02.mp3
+15-freeport.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Whoops! Wrong key. Try to keep up!,[sarcastic][chuckling] Whoops! Wrong key. Try to keep up!,15-freeport/15-freeport.wrong.01.mp3
+15-freeport.wrong.02,60098e44a13341a496ee9b28612f5977,I don't have to keep up. I just have to be right.,[determined] I don't have to keep up. I just have to be right.,15-freeport/15-freeport.wrong.02.mp3
+16-lake-titicaca.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"A wrong key! Too high up for you, mountain hero?","[sarcastic][chuckling] A wrong key! Too high up for you, mountain hero?",16-lake-titicaca/16-lake-titicaca.wrong.01.mp3
+16-lake-titicaca.wrong.02,60098e44a13341a496ee9b28612f5977,Deep breath. Okay. I'll find that key.,[determined] Deep breath. Okay. I'll find that key.,16-lake-titicaca/16-lake-titicaca.wrong.02.mp3
+17-iceland.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Are your fingers frozen?,[sarcastic] Wrong key! Are your fingers frozen?,17-iceland/17-iceland.wrong.01.mp3
+17-iceland.wrong.02,60098e44a13341a496ee9b28612f5977,I will warm up my fingers and find the right key.,[determined] I will warm up my fingers and find the right key.,17-iceland/17-iceland.wrong.02.mp3
+18-shanghai.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key. I won't tell anyone.,[sarcastic] Wrong key. I won't tell anyone.,18-shanghai/18-shanghai.wrong.01.mp3
+18-shanghai.wrong.02,60098e44a13341a496ee9b28612f5977,"Be quiet, drone. I'll find the right key.","[determined] Be quiet, drone. I'll find the right key.",18-shanghai/18-shanghai.wrong.02.mp3
+19-chile.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Are you rolling down the hill?,[sarcastic][chuckling] Wrong key! Are you rolling down the hill?,19-chile/19-chile.wrong.01.mp3
+19-chile.wrong.02,60098e44a13341a496ee9b28612f5977,I'm okay. I'll find the right key.,[determined] I'm okay. I'll find the right key.,19-chile/19-chile.wrong.02.mp3
+20-oslo.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Your typing is as cold as the sea.,[sarcastic] Wrong key! Your typing is as cold as the sea.,20-oslo/20-oslo.wrong.01.mp3
+20-oslo.wrong.02,60098e44a13341a496ee9b28612f5977,Watch me. I'll find the right key.,[determined] Watch me. I'll find the right key.,20-oslo/20-oslo.wrong.02.mp3
+21-rome.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Wrong key! Rome wasn't built in a day, and your word isn't either.","[sarcastic][chuckling] Wrong key! Rome wasn't built in a day, and your word isn't either.",21-rome/21-rome.wrong.01.mp3
+21-rome.wrong.02,60098e44a13341a496ee9b28612f5977,That's okay. I'll find the right key.,[determined] That's okay. I'll find the right key.,21-rome/21-rome.wrong.02.mp3
+22-lisbon.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Are you lost in Lisbon?,[sarcastic] Wrong key! Are you lost in Lisbon?,22-lisbon/22-lisbon.wrong.01.mp3
+22-lisbon.wrong.02,60098e44a13341a496ee9b28612f5977,Not lost. I'll find the right key.,[determined] Not lost. I'll find the right key.,22-lisbon/22-lisbon.wrong.02.mp3
+23-prague.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Wrong key! Careful, or you'll fall off the bridge.","[sarcastic][chuckling] Wrong key! Careful, or you'll fall off the bridge.",23-prague/23-prague.wrong.01.mp3
+23-prague.wrong.02,60098e44a13341a496ee9b28612f5977,I'm still on the bridge. Let me find the key.,[determined] I'm still on the bridge. Let me find the key.,23-prague/23-prague.wrong.02.mp3
+24-hungary.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You are too slow for the river.,[sarcastic] Wrong key! You are too slow for the river.,24-hungary/24-hungary.wrong.01.mp3
+24-hungary.wrong.02,60098e44a13341a496ee9b28612f5977,Okay. Slowly. I'll find the right one.,[determined] Okay. Slowly. I'll find the right one.,24-hungary/24-hungary.wrong.02.mp3
+25-ghana.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Your word is coming apart like loose thread.,[sarcastic][chuckling] Wrong key! Your word is coming apart like loose thread.,25-ghana/25-ghana.wrong.01.mp3
+25-ghana.wrong.02,60098e44a13341a496ee9b28612f5977,I'll find the right key and tie it back up.,[determined] I'll find the right key and tie it back up.,25-ghana/25-ghana.wrong.02.mp3
+26-cuba.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Beep beep! Traffic jam!,[sarcastic][chuckling] Wrong key! Beep beep! Traffic jam!,26-cuba/26-cuba.wrong.01.mp3
+26-cuba.wrong.02,60098e44a13341a496ee9b28612f5977,No problem. I'll find the right key.,[determined] No problem. I'll find the right key.,26-cuba/26-cuba.wrong.02.mp3
+27-mexico.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You tripped on the steps!,[sarcastic][chuckling] Wrong key! You tripped on the steps!,27-mexico/27-mexico.wrong.01.mp3
+27-mexico.wrong.02,60098e44a13341a496ee9b28612f5977,I'll get up and find the right key.,[determined] I'll get up and find the right key.,27-mexico/27-mexico.wrong.02.mp3
+28-berlin.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! The gate stays shut!,[sarcastic][chuckling] Wrong key! The gate stays shut!,28-berlin/28-berlin.wrong.01.mp3
+28-berlin.wrong.02,60098e44a13341a496ee9b28612f5977,Not for long. I'll find the right key.,[determined] Not for long. I'll find the right key.,28-berlin/28-berlin.wrong.02.mp3
+29-wellington.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Whoosh! Wrong key. The wind is laughing at you.,[sarcastic][chuckling] Whoosh! Wrong key. The wind is laughing at you.,29-wellington/29-wellington.wrong.01.mp3
+29-wellington.wrong.02,60098e44a13341a496ee9b28612f5977,Let it laugh. I'll find the right key.,[determined] Let it laugh. I'll find the right key.,29-wellington/29-wellington.wrong.02.mp3
+30-whitby.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,"Wrong key! So many steps, and you're tired already?","[sarcastic][chuckling] Wrong key! So many steps, and you're tired already?",30-whitby/30-whitby.wrong.01.mp3
+30-whitby.wrong.02,60098e44a13341a496ee9b28612f5977,Not tired. I'll find the right key.,[determined] Not tired. I'll find the right key.,30-whitby/30-whitby.wrong.02.mp3
+31-vietnam.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You're drifting around the bay.,[sarcastic][chuckling] Wrong key! You're drifting around the bay.,31-vietnam/31-vietnam.wrong.01.mp3
+31-vietnam.wrong.02,60098e44a13341a496ee9b28612f5977,I'll sail my boat to the right key.,[determined] I'll sail my boat to the right key.,31-vietnam/31-vietnam.wrong.02.mp3
+32-queensland.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! The waves are laughing at you.,[sarcastic][chuckling] Wrong key! The waves are laughing at you.,32-queensland/32-queensland.wrong.01.mp3
+32-queensland.wrong.02,60098e44a13341a496ee9b28612f5977,Okay. Nice and slow. I'll find it.,[determined] Okay. Nice and slow. I'll find it.,32-queensland/32-queensland.wrong.02.mp3
+33-yemen.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You'll never reach the top of the tower.,[sarcastic][chuckling] Wrong key! You'll never reach the top of the tower.,33-yemen/33-yemen.wrong.01.mp3
+33-yemen.wrong.02,60098e44a13341a496ee9b28612f5977,"Yes, I will. I'll find the right key.","[determined] Yes, I will. I'll find the right key.",33-yemen/33-yemen.wrong.02.mp3
+34-zurich.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Too bad for you!,[sarcastic] Wrong key! Too bad for you!,34-zurich/34-zurich.wrong.01.mp3
+34-zurich.wrong.02,60098e44a13341a496ee9b28612f5977,Zap me all you want. I'll find the right key.,[determined] Zap me all you want. I'll find the right key.,34-zurich/34-zurich.wrong.02.mp3
+35-cook-islands.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Your typing floats away on the waves.,[sarcastic][chuckling] Wrong key! Your typing floats away on the waves.,35-cook-islands/35-cook-islands.wrong.01.mp3
+35-cook-islands.wrong.02,60098e44a13341a496ee9b28612f5977,I will swim after the right key.,[determined] I will swim after the right key.,35-cook-islands/35-cook-islands.wrong.02.mp3
+36-waterloo.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You'll never climb that hill.,[sarcastic][chuckling] Wrong key! You'll never climb that hill.,36-waterloo/36-waterloo.wrong.01.mp3
+36-waterloo.wrong.02,60098e44a13341a496ee9b28612f5977,I'll climb it. I'll find the right key.,[determined] I'll climb it. I'll find the right key.,36-waterloo/36-waterloo.wrong.02.mp3
+37-mawlamyine.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! You're slipping down the ridge.,[sarcastic][chuckling] Wrong key! You're slipping down the ridge.,37-mawlamyine/37-mawlamyine.wrong.01.mp3
+37-mawlamyine.wrong.02,60098e44a13341a496ee9b28612f5977,Okay. I'll find the right key.,[determined] Okay. I'll find the right key.,37-mawlamyine/37-mawlamyine.wrong.02.mp3
+38-south-africa.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! A cloud is covering your eyes.,[sarcastic][chuckling] Wrong key! A cloud is covering your eyes.,38-south-africa/38-south-africa.wrong.01.mp3
+38-south-africa.wrong.02,60098e44a13341a496ee9b28612f5977,The cloud is moving. I'll find the right key.,[determined] The cloud is moving. I'll find the right key.,38-south-africa/38-south-africa.wrong.02.mp3
+39-bangkok.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! Your typing floats off down the river.,[sarcastic][chuckling] Wrong key! Your typing floats off down the river.,39-bangkok/39-bangkok.wrong.01.mp3
+39-bangkok.wrong.02,60098e44a13341a496ee9b28612f5977,I'll bring it back. Ready.,[determined] I'll bring it back. Ready.,39-bangkok/39-bangkok.wrong.02.mp3
+40-phoenix.wrong.01,9cb0315c0f084aa1befa4f3afe46d23d,Wrong key! The desert is too hot for you.,[sarcastic][chuckling] Wrong key! The desert is too hot for you.,40-phoenix/40-phoenix.wrong.01.mp3
+40-phoenix.wrong.02,60098e44a13341a496ee9b28612f5977,Not yet. I'll find the right key.,[determined] Not yet. I'll find the right key.,40-phoenix/40-phoenix.wrong.02.mp3
