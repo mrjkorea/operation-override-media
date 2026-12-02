@@ -8,7 +8,7 @@ Encoded H.264, no audio, CRF 26 (about 1.1-1.3 Mbps), faststart.
 ## Rules for every new film and voice line (3 Dec 2026)
 
 1. **Locked Dad and boy.** Every new film that shows Dad and the boy starts from the same locked picture of them
-   (`game-try/refs/locked-dad-boy-sheet.png` style: Dad clean-shaven in his coat, the boy with no glasses, both
+   (`game-try/refs/locked-dad-boy-sheet.png`; Dad clean-shaven in his coat, the boy with no glasses, both
    fully inside the red-and-cream balloon basket). Never make a new start picture from scratch.
 2. **Voice first.** The films are silent. The game plays the voices over them. Every line has a start time
    (`at_ms` in `content/script/en.csv`) that matches its shot. A voice is never cut off: when the next shot
