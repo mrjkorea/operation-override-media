@@ -1,0 +1,21 @@
+line_id	text	path	md5	duration	text_source
+lesson.tease.01	Huh, wonky.	game-try/voice/hal3/lesson/tease-01.mp3	64a6bee04df42cb9376c6a8e9e2822ff	1.175438	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-01.mp3
+lesson.tease.02	Oh dear, you missed.	game-try/voice/hal3/lesson/tease-02.mp3	26879a2a766153103469919b52f53785	1.515000	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-02.mp3
+lesson.tease.03	Hehe, not that one.	game-try/voice/hal3/lesson/tease-03.mp3	d01cd009624f11fa15ebf59be7ea0d4f	1.541125	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-03.mp3
+lesson.tease.04	Is that your finger?	game-try/voice/hal3/lesson/tease-04.mp3	e88f9c67deed2eb399f75c1664bec518	1.358250	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-04.mp3
+lesson.tease.05	Try again, little typist.	game-try/voice/hal3/lesson/tease-05.mp3	e917197cdf0740d48bfc34275b886722	1.697875	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-05.mp3
+lesson.tease.06	Oops, I saw that.	game-try/voice/hal3/lesson/tease-06.mp3	77d3a3e37df905604a5754c261c63c27	1.593375	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-06.mp3
+lesson.tease.07	No, no, no.	game-try/voice/hal3/lesson/tease-07.mp3	6dc999d5a396dd44a93dbde2d54694d7	1.044813	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-07.mp3
+lesson.tease.08	That was not the key.	game-try/voice/hal3/lesson/tease-08.mp3	3c0391565fe05bb93a16b98f2fdb9080	1.462750	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-08.mp3
+lesson.tease.09	You are making this easy for me.	game-try/voice/hal3/lesson/tease-09.mp3	306ffb1adb0c47581439a80f9339175e	1.776250	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-09.mp3
+lesson.tease.10	Wrong again.	game-try/voice/hal3/lesson/tease-10.mp3	ab96bfc6abac4e66d2c8349cae2d4ffd	1.044813	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/tease-10.mp3
+lesson.upset.01	No, you got it.	game-try/voice/hal3/lesson/upset-01.mp3	3d5aa292866a8005aebeea3d21b83675	1.645625	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-01.mp3
+lesson.upset.02	Ah, how did you do that?	game-try/voice/hal3/lesson/upset-02.mp3	f27ec6502eba69d8ef2b555677280961	2.011313	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-02.mp3
+lesson.upset.03	This is not fair.	game-try/voice/hal3/lesson/upset-03.mp3	a848163aa43592d0600df1b35a3e74dc	1.358250	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-03.mp3
+lesson.upset.04	Stop doing so well.	game-try/voice/hal3/lesson/upset-04.mp3	43e40402aa3ea5c74873016756732d6e	1.515000	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-04.mp3
+lesson.upset.05	Oh no, you are getting closer.	game-try/voice/hal3/lesson/upset-05.mp3	126f7941afaf6b899fd286cb8a51dc65	2.429313	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-05.mp3
+lesson.upset.06	My key. Stay back.	game-try/voice/hal3/lesson/upset-06.mp3	a8703e9bda323ce56cf88e92e52d458d	2.298688	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-06.mp3
+lesson.upset.07	I do not like this.	game-try/voice/hal3/lesson/upset-07.mp3	3f591c55ca3a21fecc05fb1de1b99992	1.515000	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-07.mp3
+lesson.upset.08	You were not supposed to get that.	game-try/voice/hal3/lesson/upset-08.mp3	cbc879e6938f38310e91704d8994df39	1.828500	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-08.mp3
+lesson.upset.09	Hm. Lucky.	game-try/voice/hal3/lesson/upset-09.mp3	4725b42ea4ee74529864e85cff7cab12	1.541125	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-09.mp3
+lesson.upset.10	No, no, no. You cannot win.	game-try/voice/hal3/lesson/upset-10.mp3	1c056b7339b25fcb26abc43b3e092a93	2.429313	local ASR (faster-whisper small.en) of old oslo-try/voice/drone/upset-10.mp3
