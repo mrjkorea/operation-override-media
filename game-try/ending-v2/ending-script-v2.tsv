@@ -1,0 +1,14 @@
+line_id	speaker	text	fish_text	audio_file	shot
+ending.film.01	dad	Forty friends, forty keys. Our super keyboard is back together!	[proud, warm] Forty friends, forty keys. [proud, warm] Our super keyboard is back together!	voice/ending.film.01.mp3	s1-keyboard-complete
+ending.film.02	ai	Clever. But you can't reach me up here, in my station.	[sarcastic, cold, excited] Clever. [sarcastic, cold, excited] But you can't reach me up here, in my station.	voice/ending.film.02.mp3	s2-drone-flees
+ending.film.03	ai	My station is full of computers. Here, I am stronger than ever.	[sarcastic, cold, excited] My station is full of computers. [sarcastic, cold, excited] Here, I am stronger than ever.	voice/ending.film.03.mp3	s3-station-inside
+ending.film.04	dad	Now type the master key, the last line, on our super keyboard. Go slowly. Every letter, just right.	[warm, calm] Now type the master key, the last line, on our super keyboard. [warm, calm] Go slowly. [warm, calm] Every letter, just right.	voice/ending.film.04.mp3	s4-ready-at-keyboard
+ending.film.05	boy	Dad, I can do this.	[excited, brave, hopeful] Dad, I can do this.	voice/ending.film.05.mp3	s4-ready-at-keyboard
+ending.film.06	ai	Type all you like, little typist. One wrong letter, and I win.	[sarcastic, cold, excited] Type all you like, little typist. [sarcastic, cold, excited] One wrong letter, and I win.	voice/ending.film.06.mp3	s5-typing-master-key
+ending.film.07	dad	Don't listen to it. Look at each letter. Slow and careful.	[warm, calm] Don't listen to it. [warm, calm] Look at each letter. [warm, calm] Slow and careful.	voice/ending.film.07.mp3	s5-typing-master-key
+ending.film.08	ai	No. No! My station is falling! This cannot be!	[angry, cold] No. [angry, cold] No! [angry, cold] My station is falling! [angry, cold] This cannot be!	voice/ending.film.08.mp3	s6-station-breaks
+ending.film.09	boy	Dad, is anyone up there?	[worried, brave] Dad, is anyone up there?	voice/ending.film.09.mp3	s7-sky-clears
+ending.film.10	dad	No one. Only machines. Everyone is safe.	[warm, calm] No one. [warm, calm] Only machines. [warm, calm] Everyone is safe.	voice/ending.film.10.mp3	s7-sky-clears
+ending.film.11	boy	Look! The keyboards are working again!	[proud, excited] Look! [proud, excited] The keyboards are working again!	voice/ending.film.11.mp3	s8-keyboards-light-up
+ending.film.12	dad	You did it, son. Our super keyboard switched it off, and every keyboard on Earth is back.	[proud, warm] You did it, son. [proud, warm] Our super keyboard switched it off, and every keyboard on Earth is back.	voice/ending.film.12.mp3	s8-keyboards-light-up
+ending.film.13	boy	And guess what, Dad? Now I really know some world history!	[happy, excited] And guess what, Dad? [happy, excited] Now I really know some world history!	voice/ending.film.13.mp3	s9-balloon-happy

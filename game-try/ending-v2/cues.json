@@ -1,0 +1,201 @@
+{
+ "film": "ending-film.mp4",
+ "fps": 24,
+ "total_frames": 1702,
+ "total_ms": 70917,
+ "note": "TEST. Silent film; play each voice at at_ms (ms from film start). No timer anywhere. Final typing line (old script): SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW. Suggested: the game may pause the film at typing_pause_at_ms for the master-key typing screen, play ending.film.06/07 over it, and resume at s6 after success.",
+ "typing_pause_at_ms": 41458,
+ "shots": [
+  {
+   "shot": "s1-keyboard-complete",
+   "start_ms": 0,
+   "frames": 172,
+   "source_frames": 145,
+   "hold_frames": 27,
+   "source_md5": "0c8ba6d01534fbc4d52defbe2e38818f"
+  },
+  {
+   "shot": "s2-drone-flees",
+   "start_ms": 7167,
+   "frames": 145,
+   "source_frames": 145,
+   "hold_frames": 0,
+   "source_md5": "2500bf136714ede97fbb2ebaef8fbca6"
+  },
+  {
+   "shot": "s3-station-inside",
+   "start_ms": 13208,
+   "frames": 145,
+   "source_frames": 145,
+   "hold_frames": 0,
+   "source_md5": "2a9692d8094aa6e5ef1985ed8dd0aa7f"
+  },
+  {
+   "shot": "s4-ready-at-keyboard",
+   "start_ms": 19250,
+   "frames": 286,
+   "source_frames": 145,
+   "hold_frames": 141,
+   "source_md5": "1ed04940ebf3315bc47f87ccadb8dcf2"
+  },
+  {
+   "shot": "s5-typing-master-key",
+   "start_ms": 31167,
+   "frames": 247,
+   "source_frames": 145,
+   "hold_frames": 102,
+   "source_md5": "df5b5870e3ca322f8801c6cbbfded91e"
+  },
+  {
+   "shot": "s6-station-breaks",
+   "start_ms": 41458,
+   "frames": 145,
+   "source_frames": 145,
+   "hold_frames": 0,
+   "source_md5": "3398568facb6cdf1073623b0364ffc3a"
+  },
+  {
+   "shot": "s7-sky-clears",
+   "start_ms": 47500,
+   "frames": 166,
+   "source_frames": 145,
+   "hold_frames": 21,
+   "source_md5": "b08aea1c2fa0da73705fc1aae3a6ff18"
+  },
+  {
+   "shot": "s8-keyboards-light-up",
+   "start_ms": 54417,
+   "frames": 251,
+   "source_frames": 145,
+   "hold_frames": 106,
+   "source_md5": "28b3a447af60fe27e095a7623c5c40bd"
+  },
+  {
+   "shot": "s9-balloon-happy",
+   "start_ms": 64875,
+   "frames": 145,
+   "source_frames": 145,
+   "hold_frames": 0,
+   "source_md5": "1ce58f8e747736582908e73414d821b8"
+  }
+ ],
+ "cues": [
+  {
+   "line_id": "ending.film.01",
+   "speaker": "dad",
+   "text": "Forty friends, forty keys. Our super keyboard is back together!",
+   "audio": "voice/ending.film.01.mp3",
+   "at_ms": 350,
+   "dur_ms": 6191,
+   "shot": "s1-keyboard-complete"
+  },
+  {
+   "line_id": "ending.film.02",
+   "speaker": "ai",
+   "text": "Clever. But you can't reach me up here, in my station.",
+   "audio": "voice/ending.film.02.mp3",
+   "at_ms": 7467,
+   "dur_ms": 4232,
+   "shot": "s2-drone-flees"
+  },
+  {
+   "line_id": "ending.film.03",
+   "speaker": "ai",
+   "text": "My station is full of computers. Here, I am stronger than ever.",
+   "audio": "voice/ending.film.03.mp3",
+   "at_ms": 13508,
+   "dur_ms": 4441,
+   "shot": "s3-station-inside"
+  },
+  {
+   "line_id": "ending.film.04",
+   "speaker": "dad",
+   "text": "Now type the master key, the last line, on our super keyboard. Go slowly. Every letter, just right.",
+   "audio": "voice/ending.film.04.mp3",
+   "at_ms": 19550,
+   "dur_ms": 8620,
+   "shot": "s4-ready-at-keyboard"
+  },
+  {
+   "line_id": "ending.film.05",
+   "speaker": "boy",
+   "text": "Dad, I can do this.",
+   "audio": "voice/ending.film.05.mp3",
+   "at_ms": 28520,
+   "dur_ms": 2011,
+   "shot": "s4-ready-at-keyboard"
+  },
+  {
+   "line_id": "ending.film.06",
+   "speaker": "ai",
+   "text": "Type all you like, little typist. One wrong letter, and I win.",
+   "audio": "voice/ending.film.06.mp3",
+   "at_ms": 31467,
+   "dur_ms": 4624,
+   "shot": "s5-typing-master-key"
+  },
+  {
+   "line_id": "ending.film.07",
+   "speaker": "dad",
+   "text": "Don't listen to it. Look at each letter. Slow and careful.",
+   "audio": "voice/ending.film.07.mp3",
+   "at_ms": 36440,
+   "dur_ms": 4388,
+   "shot": "s5-typing-master-key"
+  },
+  {
+   "line_id": "ending.film.08",
+   "speaker": "ai",
+   "text": "No. No! My station is falling! This cannot be!",
+   "audio": "voice/ending.film.08.mp3",
+   "at_ms": 41758,
+   "dur_ms": 5068,
+   "shot": "s6-station-breaks"
+  },
+  {
+   "line_id": "ending.film.09",
+   "speaker": "boy",
+   "text": "Dad, is anyone up there?",
+   "audio": "voice/ending.film.09.mp3",
+   "at_ms": 47800,
+   "dur_ms": 1959,
+   "shot": "s7-sky-clears"
+  },
+  {
+   "line_id": "ending.film.10",
+   "speaker": "dad",
+   "text": "No one. Only machines. Everyone is safe.",
+   "audio": "voice/ending.film.10.mp3",
+   "at_ms": 50109,
+   "dur_ms": 3683,
+   "shot": "s7-sky-clears"
+  },
+  {
+   "line_id": "ending.film.11",
+   "speaker": "boy",
+   "text": "Look! The keyboards are working again!",
+   "audio": "voice/ending.film.11.mp3",
+   "at_ms": 54717,
+   "dur_ms": 2534,
+   "shot": "s8-keyboards-light-up"
+  },
+  {
+   "line_id": "ending.film.12",
+   "speaker": "dad",
+   "text": "You did it, son. Our super keyboard switched it off, and every keyboard on Earth is back.",
+   "audio": "voice/ending.film.12.mp3",
+   "at_ms": 57600,
+   "dur_ms": 6661,
+   "shot": "s8-keyboards-light-up"
+  },
+  {
+   "line_id": "ending.film.13",
+   "speaker": "boy",
+   "text": "And guess what, Dad? Now I really know some world history!",
+   "audio": "voice/ending.film.13.mp3",
+   "at_ms": 65175,
+   "dur_ms": 2978,
+   "shot": "s9-balloon-happy"
+  }
+ ]
+}
