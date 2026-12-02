@@ -1,0 +1,154 @@
+line_id	text	path	md5	duration
+01-france.sound.01	fff	game-try/voice/harper/01-france/01-france.sound.01.mp3	1b18efdf8993cb47f72d534041c6c4b0	0.757438
+01-france.dict.02	f f f	game-try/voice/harper/01-france/01-france.dict.02.mp3	2e4726da54b4959b33d5dce0d34ea3b8	0.888063
+01-france.dict.03	ff ff	game-try/voice/harper/01-france/01-france.dict.03.mp3	be94579b81367d1a6c0e0f11792f4274	2.194188
+02-amsterdam.sound.01	aaa	game-try/voice/harper/02-amsterdam/02-amsterdam.sound.01.mp3	f4d21cc04b0288e87e9548df80d96035	1.541125
+02-amsterdam.dict.02	a a a	game-try/voice/harper/02-amsterdam/02-amsterdam.dict.02.mp3	8d36302dc7f08b975666f4ac66ca34f0	1.175438
+02-amsterdam.dict.03	faf aff	game-try/voice/harper/02-amsterdam/02-amsterdam.dict.03.mp3	2f9cb117b95ed097dc8aed0c2a460647	0.861938
+03-taiwan.sound.01	tuh	game-try/voice/harper/03-taiwan/03-taiwan.sound.01.mp3	e55ccdf2c017255dafde8d64dd1a03b5	1.044813
+03-taiwan.dict.02	aft	game-try/voice/harper/03-taiwan/03-taiwan.dict.02.mp3	230414fd7bc95797508e24470d4e25ff	0.861938
+03-taiwan.dict.03	aft taf	game-try/voice/harper/03-taiwan/03-taiwan.dict.03.mp3	98e6c56766557510050981b2aad45288	0.992563
+04-canada.sound.01	kuh	game-try/voice/harper/04-canada/04-canada.sound.01.mp3	2342a78a056ae4905e776446186ed160	0.522375
+04-canada.dict.02	a fact	game-try/voice/harper/04-canada/04-canada.dict.02.mp3	2cbb5e42eb63f11821f3940399bda035	0.888063
+review-01.dict.01	a fact	game-try/voice/harper/review-01/review-01.dict.01.mp3	63391df16c90f8a961132d5c2e1f7ff3	0.992563
+review-01.dict.02	tact	game-try/voice/harper/review-01/review-01.dict.02.mp3	1838716f4b8a65255dcedd8d88828e1f	0.757438
+05-japan.sound.01	juh	game-try/voice/harper/05-japan/05-japan.sound.01.mp3	6b8233d4ff92d5d83ae8ba60a7467e56	1.097063
+05-japan.dict.02	jat	game-try/voice/harper/05-japan/05-japan.dict.02.mp3	8c0f729db6c99119800ee02f93cb5b74	0.861938
+05-japan.dict.03	fj fj	game-try/voice/harper/05-japan/05-japan.dict.03.mp3	4b6a5a54c097009692dcc4709a269c90	1.306063
+06-haiti.sound.01	huh	game-try/voice/harper/06-haiti/06-haiti.sound.01.mp3	b176391142afe3c1042b4f8b101daf9d	0.574625
+06-haiti.dict.02	aha	game-try/voice/harper/06-haiti/06-haiti.dict.02.mp3	6bf5e80fc86e91ecf7f984ba307f995a	0.888063
+06-haiti.dict.03	ha ha ha	game-try/voice/harper/06-haiti/06-haiti.dict.03.mp3	70ab875a44e902bf72da5f6928d1721b	0.861938
+07-india.sound.01	ih	game-try/voice/harper/07-india/07-india.sound.01.mp3	59118b589551e0e359d58da3c4ca4406	0.705188
+07-india.dict.02	if it	game-try/voice/harper/07-india/07-india.dict.02.mp3	74e74293f2666ec82d2ab9223a004f46	0.574625
+08-singapore.sound.01	sss	game-try/voice/harper/08-singapore/08-singapore.sound.01.mp3	bb0e729f8bfbb8758b7015912779787d	0.391750
+08-singapore.dict.02	sift it	game-try/voice/harper/08-singapore/08-singapore.dict.02.mp3	9fd663b5f7df8c31ff69da9f0d0aeb2f	0.888063
+08-singapore.dict.03	it is a fact	game-try/voice/harper/08-singapore/08-singapore.dict.03.mp3	65e246f33c7de51b990986b5d1560440	1.044813
+review-02.dict.01	if it is a fact	game-try/voice/harper/review-02/review-02.dict.01.mp3	118d7e758672c6094577400835cc97b9	1.175438
+review-02.dict.02	sift it	game-try/voice/harper/review-02/review-02.dict.02.mp3	1447633cc9db7fe43543761ba3a527b9	0.888063
+09-korea.sound.01	kuh, kuh	game-try/voice/harper/09-korea/09-korea.sound.01.mp3	b24d78c7fd8a20dc17328992c21b2996	1.306063
+09-korea.dict.02	stack it	game-try/voice/harper/09-korea/09-korea.dict.02.mp3	a9e3b07ff20ef771d83ce06ef46197f6	0.861938
+09-korea.dict.03	a skit	game-try/voice/harper/09-korea/09-korea.dict.03.mp3	f50003a4ed64d2518954301e6b7aca00	0.861938
+10-athens.sound.01	thhh	game-try/voice/harper/10-athens/10-athens.sound.01.mp3	792f3cb8d692362860b27bc6ad191a86	0.861938
+10-athens.dict.02	a thick stack	game-try/voice/harper/10-athens/10-athens.dict.02.mp3	863c5f70859754169a44ba0ba12a5d53	1.515000
+11-dubai.sound.01	duh	game-try/voice/harper/11-dubai/11-dubai.sound.01.mp3	61a8136cb08dd019b71fc5ead2cf33e1	0.705188
+11-dubai.dict.02	a tad thick	game-try/voice/harper/11-dubai/11-dubai.dict.02.mp3	547903fbfc9ea229dedf415f5fefb72e	1.175438
+11-dubai.dict.03	it is a fad	game-try/voice/harper/11-dubai/11-dubai.dict.03.mp3	f50998819410fc74c465dbddada3b3a9	1.044813
+12-nigeria.sound.01	nnn	game-try/voice/harper/12-nigeria/12-nigeria.sound.01.mp3	9773acff1e93adbc16dfc9799c9bc3b6	0.888063
+12-nigeria.dict.02	a thick tint	game-try/voice/harper/12-nigeria/12-nigeria.dict.02.mp3	f89026d008ced865fb080023c9e374f4	1.175438
+12-nigeria.dict.03	sniff and sniff	game-try/voice/harper/12-nigeria/12-nigeria.dict.03.mp3	7499c6e56ecf1defc8569ed8b0b869b0	1.227688
+review-03.dict.01	a fifth skit	game-try/voice/harper/review-03/review-03.dict.01.mp3	bd19c427baad2e4cdd4cb74dd789b0bb	1.097063
+review-03.dict.02	antics in an inn	game-try/voice/harper/review-03/review-03.dict.02.mp3	0c9728a9e0cf610839fa56f06c03e00f	1.306063
+13-rio-de-janeiro.sound.01	rrr	game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.sound.01.mp3	1423ecb2f8a974485e85212e7f29042a	0.861938
+13-rio-de-janeiro.dict.02	a raft drifts.	game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.dict.02.mp3	bb6801f7b428c65a8270d315594c7742	1.227688
+13-rio-de-janeiro.dict.03	it is a craft.	game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.dict.03.mp3	504b07277e473bde9720731f39f520d0	1.175438
+14-denmark.sound.01	eh	game-try/voice/harper/14-denmark/14-denmark.sound.01.mp3	6d8f918fd20177a53f234e062fbb671f	0.574625
+14-denmark.dict.02	dad treks.	game-try/voice/harper/14-denmark/14-denmark.dict.02.mp3	b0c784c5a264bfd78e3d1672510ce889	0.992563
+14-denmark.dict.03	ted and seth trek.	game-try/voice/harper/14-denmark/14-denmark.dict.03.mp3	48f4bf73621f03eb814a918384b68f14	1.175438
+15-freeport.sound.01	eee	game-try/voice/harper/15-freeport/15-freeport.sound.01.mp3	5f7dff378e643e01dfec9388142d2877	0.705188
+15-freeport.dict.02	dad is keen.	game-try/voice/harper/15-freeport/15-freeport.dict.02.mp3	dfad114e50480ecc1ab2fb8dd41ac26b	1.358250
+15-freeport.dict.03	dad seeks a street.	game-try/voice/harper/15-freeport/15-freeport.dict.03.mp3	086dee451446ef8410d6b2f60ca96403	1.645625
+16-lake-titicaca.sound.01	ay	game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.sound.01.mp3	2ecdc8855c9293aab9a9a37317061400	0.705188
+16-lake-titicaca.dict.02	a drake is in the reeds.	game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.dict.02.mp3	592ad22a2dd0c2e6e78398f383bd116f	1.541125
+16-lake-titicaca.dict.03	jane stacks a crate.	game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.dict.03.mp3	f40ad0345ef27c26d5b8989a6284000b	1.541125
+review-04.dict.01	kate seeks a raft.	game-try/voice/harper/review-04/review-04.dict.01.mp3	42de7ffbbcd4f1112396763892787b01	1.358250
+review-04.dict.02	jane and seth trek.	game-try/voice/harper/review-04/review-04.dict.02.mp3	eae6c499d2d3a1d5b20590b78c3f61ff	1.541125
+17-iceland.sound.01	eye	game-try/voice/harper/17-iceland/17-iceland.sound.01.mp3	9d7e06b10f1350dc5ece27f0ea3d6e25	0.757438
+17-iceland.dict.02	ida and dad dine.	game-try/voice/harper/17-iceland/17-iceland.dict.02.mp3	fe880d9aa539230da70749677d934bd9	1.697875
+17-iceland.dict.03	the tide is in.	game-try/voice/harper/17-iceland/17-iceland.dict.03.mp3	806bc019114104cd58f314d59006f1e8	1.227688
+18-shanghai.sound.01	shhh	game-try/voice/harper/18-shanghai/18-shanghai.sound.01.mp3	ac9b68616a0d499595fa24ec4bde7991	0.574625
+18-shanghai.dict.02	shan is in the shade.	game-try/voice/harper/18-shanghai/18-shanghai.dict.02.mp3	e380d70ff3db534873a31aa3bbea28b7	1.123188
+18-shanghai.dict.03	shan and dad dash.	game-try/voice/harper/18-shanghai/18-shanghai.dict.03.mp3	80a9610f40fa8c7e56d1c0c4f2199de4	1.462750
+19-chile.sound.01	chuh	game-try/voice/harper/19-chile/19-chile.sound.01.mp3	e4c3a20be064d2418bde5fd8e132b1dc	0.809688
+19-chile.dict.02	dad and kate chat.	game-try/voice/harper/19-chile/19-chile.dict.02.mp3	ddf484ed0dcb74f8deae2761fe768f5d	1.515000
+19-chile.dict.03	fetch the chest.	game-try/voice/harper/19-chile/19-chile.dict.03.mp3	908ccc3b6240e1260122a098e991362d	1.123188
+20-oslo.sound.01	ah	game-try/voice/harper/20-oslo/20-oslo.sound.01.mp3	caee2813b037893a4f37cfaee60c7a48	0.705188
+20-oslo.dict.02	dad nods.	game-try/voice/harper/20-oslo/20-oslo.dict.02.mp3	f0e414a9aaf0099906c3e6179f6349a0	1.175438
+20-oslo.dict.03	trot on the frost.	game-try/voice/harper/20-oslo/20-oslo.dict.03.mp3	327b38b2c7f7534b9c525d9defcb1608	1.358250
+review-05.dict.01	shan and ida chat in the shade.	game-try/voice/harper/review-05/review-05.dict.01.mp3	e53861faaa9cc4d4828d1244917537fa	2.141938
+review-05.dict.02	toss it in the chest.	game-try/voice/harper/review-05/review-05.dict.02.mp3	ef465b5af9ae871fbc891b63ae530974	1.279938
+21-rome.sound.01	oh	game-try/voice/harper/21-rome/21-rome.sound.01.mp3	22ec37fb5515177f9d2461af99241895	0.992563
+21-rome.dict.02	rosa chose those.	game-try/voice/harper/21-rome/21-rome.dict.02.mp3	aeaf7e3d8b4b5113c330dd852c977342	1.697875
+21-rome.dict.03	the drone is on the throne.	game-try/voice/harper/21-rome/21-rome.dict.03.mp3	ecb9141d8fc3d6c79b2e836ff205b954	1.593375
+22-lisbon.sound.01	lll	game-try/voice/harper/22-lisbon/22-lisbon.sound.01.mp3	689b94c8f3c35b5d50e28d1758399682	0.861938
+22-lisbon.dict.02	lift the lid.	game-try/voice/harper/22-lisbon/22-lisbon.dict.02.mp3	e193723def1d93c36e725d01254f6a7d	1.044813
+22-lisbon.dict.03	the drone is on the hill.	game-try/voice/harper/22-lisbon/22-lisbon.dict.03.mp3	f66c54352fcc861149e63c09dd688e43	1.358250
+23-prague.sound.01	puh	game-try/voice/harper/23-prague/23-prague.sound.01.mp3	a4005751d75485c45d1d966b0eb7ea6d	0.574625
+23-prague.dict.02	petra and dad plan.	game-try/voice/harper/23-prague/23-prague.dict.02.mp3	fc164b153927931e98f0af1b564f6d08	1.279938
+23-prague.dict.03	pack and trek on the path.	game-try/voice/harper/23-prague/23-prague.dict.03.mp3	8a45b63001c6712fbe5cba27d9571c80	1.358250
+24-hungary.sound.01	uh	game-try/voice/harper/24-hungary/24-hungary.sound.01.mp3	6344f20da596820798f05839f2238fd5	0.809688
+24-hungary.dict.02	petra shuts the hut.	game-try/voice/harper/24-hungary/24-hungary.dict.02.mp3	511359067c456a7ebae2289e4a9c6856	1.410500
+24-hungary.dict.03	unpack lunch on the path.	game-try/voice/harper/24-hungary/24-hungary.dict.03.mp3	dee36cf898b70f8a299f11bd8147cd91	1.541125
+review-06.dict.01	the drone is on the cliff.	game-try/voice/harper/review-06/review-06.dict.01.mp3	ef663f520a288ade93c098d4e288fd3b	1.515000
+review-06.dict.02	dad and petra unpack lunch.	game-try/voice/harper/review-06/review-06.dict.02.mp3	5ea80b1505aefd4f2c9547e208dd8f9c	1.880750
+25-ghana.sound.01	guh	game-try/voice/harper/25-ghana/25-ghana.sound.01.mp3	5217f68d3796098dbd9cd8c7ca394368	0.992563
+25-ghana.dict.02	dad digs and digs.	game-try/voice/harper/25-ghana/25-ghana.dict.02.mp3	a714244d6a21e717060ac69f2403664f	1.541125
+25-ghana.dict.03	the drone is in the fog.	game-try/voice/harper/25-ghana/25-ghana.dict.03.mp3	a9190f624de41f31d5764f00e72b4bca	1.697875
+26-cuba.sound.01	yoo	game-try/voice/harper/26-cuba/26-cuba.sound.01.mp3	243df240ddc43ff31df3f003fe7313f8	0.679125
+26-cuba.dict.02	hugo is a pupil.	game-try/voice/harper/26-cuba/26-cuba.dict.02.mp3	11a7e5826f3763980040fcaca2bed7f3	1.697875
+26-cuba.dict.03	hugo and rosa unite.	game-try/voice/harper/26-cuba/26-cuba.dict.03.mp3	64842b1b6be2433704fbf261a863c310	1.645625
+27-mexico.sound.01	mmm	game-try/voice/harper/27-mexico/27-mexico.sound.01.mp3	d8c24784f3b97cc4c17ff284973488a0	0.861938
+27-mexico.dict.02	dad has a map.	game-try/voice/harper/27-mexico/27-mexico.dict.02.mp3	249ba5063d3d406aa74d31be1a59baf6	1.175438
+27-mexico.dict.03	camp in the mist.	game-try/voice/harper/27-mexico/27-mexico.dict.03.mp3	eb7d4acb36cc5ad549ea6c2502615d33	1.175438
+28-berlin.sound.01	buh	game-try/voice/harper/28-berlin/28-berlin.sound.01.mp3	34e05854092e37cc89087994d09f4b2f	0.861938
+28-berlin.dict.02	it is a robot.	game-try/voice/harper/28-berlin/28-berlin.dict.02.mp3	96e88e2865ed98e8f27dbc7a3cf09c8c	1.097063
+28-berlin.dict.03	the drone bumps the bench.	game-try/voice/harper/28-berlin/28-berlin.dict.03.mp3	70a848814722b88fc71eba54cd48056c	1.645625
+review-07.dict.01	the drone is in the cabin.	game-try/voice/harper/review-07/review-07.dict.01.mp3	d88fbadc466d8720dea8e29e1a5ad7c6	1.697875
+review-07.dict.02	hugo has a map and a basket.	game-try/voice/harper/review-07/review-07.dict.02.mp3	caafd1a4dfa3341ae6b1dc9c5f5072c2	1.959125
+29-wellington.sound.01	wuh	game-try/voice/harper/29-wellington/29-wellington.sound.01.mp3	4bc776dfa830583f8b1340be0b4aeae0	0.705188
+29-wellington.dict.02	the drone swept in.	game-try/voice/harper/29-wellington/29-wellington.dict.02.mp3	43a9db11c5d9912329a382b631899e4f	1.227688
+29-wellington.dict.03	it is a twig.	game-try/voice/harper/29-wellington/29-wellington.dict.03.mp3	42def496b0f79b1f56d7fa9d54087f6d	1.227688
+30-whitby.sound.01	whuh	game-try/voice/harper/30-whitby/30-whitby.sound.01.mp3	42d9894625287ca209df1b3026511210	0.705188
+30-whitby.dict.02	whisk the eggs.	game-try/voice/harper/30-whitby/30-whitby.dict.02.mp3	64ae8fb6605226f23f799c8bdbbf101d	1.306063
+30-whitby.dict.03	it is a whisk.	game-try/voice/harper/30-whitby/30-whitby.dict.03.mp3	4b3f3192f3dadcd418ab61e4cae8c1bf	1.123188
+31-vietnam.sound.01	vvv	game-try/voice/harper/31-vietnam/31-vietnam.sound.01.mp3	8d1d20f1802236f2a94e9ead153110db	1.044813
+31-vietnam.dict.02	hugo is brave.	game-try/voice/harper/31-vietnam/31-vietnam.dict.02.mp3	120410185ee8ba96ea6541b8e1c6f69b	1.279938
+31-vietnam.dict.03	visit the cave.	game-try/voice/harper/31-vietnam/31-vietnam.dict.03.mp3	ffce8c6c4e5130e7fb956a515dc888ab	1.227688
+32-queensland.sound.01	kwuh	game-try/voice/harper/32-queensland/32-queensland.sound.01.mp3	d6c99d3d82a65cf511aa4d27f6b12999	0.705188
+32-queensland.dict.02	quinn has a quill.	game-try/voice/harper/32-queensland/32-queensland.dict.02.mp3	1fb64e4e5f04b100221e5fc461673f5b	1.227688
+32-queensland.dict.03	it is a squid.	game-try/voice/harper/32-queensland/32-queensland.dict.03.mp3	341570c2e68fdec1273dd8034dde8791	1.175438
+review-08.dict.01	the squid is in the cave.	game-try/voice/harper/review-08/review-08.dict.01.mp3	b92b267fb7c7ebac13a3ddca77f21596	1.541125
+review-08.dict.02	quinn whisks eggs on the stove.	game-try/voice/harper/review-08/review-08.dict.02.mp3	5d398f110743a7bfd1c7412b361658bd	2.011313
+33-yemen.sound.01	yuh	game-try/voice/harper/33-yemen/33-yemen.sound.01.mp3	8d289e1d3b4f4190a549ce603591a85d	0.757438
+33-yemen.dict.02	yusuf has a yam.	game-try/voice/harper/33-yemen/33-yemen.dict.02.mp3	a34458be7d89e06712c58e895a7658c7	1.515000
+33-yemen.dict.03	yusuf yelps at the drone.	game-try/voice/harper/33-yemen/33-yemen.dict.03.mp3	febdc881435ce3a3cd43f79057d0d5fa	1.697875
+34-zurich.sound.01	zzz	game-try/voice/harper/34-zurich/34-zurich.sound.01.mp3	5230dc77db457cc27d55e55d9016f86e	1.462750
+34-zurich.dict.02	zane dozes on the raft.	game-try/voice/harper/34-zurich/34-zurich.dict.02.mp3	b07e63f806c29414a6b04a0c37c8e44a	1.776250
+34-zurich.dict.03	the drone froze.	game-try/voice/harper/34-zurich/34-zurich.dict.03.mp3	9e38b926919b4bc41c3c682b0a1272d0	1.358250
+35-cook-islands.sound.01	uu	game-try/voice/harper/35-cook-islands/35-cook-islands.sound.01.mp3	d51a1f028f17916f31e495ad1bd8e58d	0.574625
+35-cook-islands.dict.02	brook stood in the brook.	game-try/voice/harper/35-cook-islands/35-cook-islands.dict.02.mp3	7333068d335ec026a58c369750dc6d25	1.306063
+35-cook-islands.dict.03	the drone shook.	game-try/voice/harper/35-cook-islands/35-cook-islands.dict.03.mp3	d0e65a819c62147bda79cadf4f754cfb	1.175438
+36-waterloo.sound.01	ooo	game-try/voice/harper/36-waterloo/36-waterloo.sound.01.mp3	90e2b8fb81228a9cad5defdfaf5dbd80	0.574625
+36-waterloo.dict.02	the drone is on the roof.	game-try/voice/harper/36-waterloo/36-waterloo.dict.02.mp3	5b21128ad86ad8948706d6f4176c3b1a	1.358250
+36-waterloo.dict.03	brook has food at noon.	game-try/voice/harper/36-waterloo/36-waterloo.dict.03.mp3	cb139723e7120d131fda45cf798e4836	1.645625
+review-09.dict.01	yusuf stood on the roof.	game-try/voice/harper/review-09/review-09.dict.01.mp3	7b834bd717e5661372a54c7f1ff715e0	1.410500
+review-09.dict.02	zane froze on the roof.	game-try/voice/harper/review-09/review-09.dict.02.mp3	0c53fa863af05f9b5c7e039ca93c0ad8	1.541125
+37-mawlamyine.sound.01	aww	game-try/voice/harper/37-mawlamyine/37-mawlamyine.sound.01.mp3	ae8cba00ac045148b50f1f3753463fa4	0.888063
+37-mawlamyine.dict.02	Zaw has a shawl.	game-try/voice/harper/37-mawlamyine/37-mawlamyine.dict.02.mp3	f007b8fc374637971bd69aec8e7e385d	1.227688
+37-mawlamyine.dict.03	The macaw squawks at the drone.	game-try/voice/harper/37-mawlamyine/37-mawlamyine.dict.03.mp3	c02e40ff1c23bccec839a834eaf469fc	1.776250
+38-south-africa.sound.01	ow	game-try/voice/harper/38-south-africa/38-south-africa.sound.01.mp3	875377ea71d1f8f3be45a95d290da28f	0.574625
+38-south-africa.dict.02	The drone is down in the town.	game-try/voice/harper/38-south-africa/38-south-africa.dict.02.mp3	7b1a7480b05b3f60c03e16ed465b67a5	1.880750
+38-south-africa.dict.03	How now brown cow?	game-try/voice/harper/38-south-africa/38-south-africa.dict.03.mp3	bd99b80346e8ea69cb5c449fa2c0b096	1.306063
+39-bangkok.sound.01	nng	game-try/voice/harper/39-bangkok/39-bangkok.sound.01.mp3	74925701a768779a1aede8d64933cb4c	1.933000
+39-bangkok.dict.02	Bring the string along.	game-try/voice/harper/39-bangkok/39-bangkok.dict.02.mp3	284c58fcc29c1a0d3979bd3f4e5c6450	1.697875
+39-bangkok.dict.03	Pong is strong.	game-try/voice/harper/39-bangkok/39-bangkok.dict.03.mp3	a615d59d0e9b5a714c92dd2ea3cd6224	1.227688
+40-phoenix.sound.01	ks	game-try/voice/harper/40-phoenix/40-phoenix.sound.01.mp3	123494120d4775fe251c2eba22395aaf	1.044813
+40-phoenix.dict.02	Max expects a text.	game-try/voice/harper/40-phoenix/40-phoenix.dict.02.mp3	366de925911769721464ba0ed2a5b104	1.645625
+40-phoenix.dict.03	Max and Zaw relax.	game-try/voice/harper/40-phoenix/40-phoenix.dict.03.mp3	ae85a74235be9964618b3713f605e865	1.541125
+review-10.dict.01	Bring the drone down now.	game-try/voice/harper/review-10/review-10.dict.01.mp3	0827684ff589753b177de12a2762e046	1.358250
+review-10.dict.02	How strong is the drone now?	game-try/voice/harper/review-10/review-10.dict.02.mp3	12c7684be677e394a1ac67de4b141a48	1.541125
+words.basket	basket	game-try/voice/harper/words/basket.mp3	0b4968cdb7059e18d8c17e94cb85daba	0.809688
+words.canoe	canoe	game-try/voice/harper/words/canoe.mp3	2c7d971d08ad01abe48a0cff2d874f55	0.861938
+words.drake	drake	game-try/voice/harper/words/drake.mp3	c7b96e6a2514f0f717b303d9d20cdea6	0.705188
+words.drone	drone	game-try/voice/harper/words/drone.mp3	9d50ded0a38b76a0dcf91f3478d64b76	0.888063
+words.jump-rope	jump rope	game-try/voice/harper/words/jump-rope.mp3	8aaad5c22ef8964ac6237ae4cce52e2c	0.861938
+words.macaw	macaw	game-try/voice/harper/words/macaw.mp3	234ae6d12f0def84c8c965675bea5f48	0.809688
+words.maracas	maracas	game-try/voice/harper/words/maracas.mp3	467022606331bfe53fa73d2717543da3	1.044813
+words.music-notes	music notes	game-try/voice/harper/words/music-notes.mp3	5ce8d1a280728551163be21af7d6d0aa	1.227688
+words.piano	piano	game-try/voice/harper/words/piano.mp3	6ab1aa28955ddfd16d4debac2e128b0a	1.044813
+words.rain	rain	game-try/voice/harper/words/rain.mp3	bfb7d0d5ed764a47bf9924d2d7f74aa0	0.888063
+words.reed	reed	game-try/voice/harper/words/reed.mp3	11c9bfb7756cb45923632ab56bf00621	0.705188
+words.volcano	volcano	game-try/voice/harper/words/volcano.mp3	a276957c1d22718228a9c150ee4394b0	1.044813
+words.whistle	whistle	game-try/voice/harper/words/whistle.mp3	24c0fa9085f0310f685ce0b1bba79af6	0.705188
+words.worm	worm	game-try/voice/harper/words/worm.mp3	0937c2c2a14737f572cd4ccb2c39a97a	0.861938
+words.yo-yo	yo-yo	game-try/voice/harper/words/yo-yo.mp3	5c7bc63220573b337d2b6c7bbc5951b9	0.888063
+words.zucchini	zucchini	game-try/voice/harper/words/zucchini.mp3	cd5e61df7d68e0336db5efc8aec2cbfd	0.940313
