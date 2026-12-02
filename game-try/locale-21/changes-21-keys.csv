@@ -1,0 +1,316 @@
+locale,line_id,old,new
+en,opening.film.17,Stay close to me. We have a long walk ahead.,Stay close to me. We have a long flight in the balloon ahead.
+en,start.home.25,Then let's go. Our first stop is France.,Then let's go. The balloon's first stop is France.
+en,01-france.arrive.03,"It can fly, and we walk. But we never give up.","It can fly, and we follow in the balloon. But we never give up."
+en,02-amsterdam.key.01,"Those claws took my A key! Our sound is a, like in cat.","That rope took my A key! Our sound is a, like in cat."
+en,03-taiwan.arrive.01,Got it! I fly. You walk. I win!,Got it! I fly. Your balloon is slow. I win!
+en,03-taiwan.won.01,Sparks! You pried my claws open! This is not fair!,Sparks! Your magnet pulled my keycap away! This is not fair!
+en,05-japan.won.01,Impossible! My claws are empty! Empty!,Impossible! My hold is empty! Empty!
+en,14-denmark.key.01,"The claws took my E key! Our sound is e, like in Denmark.","That sticky pad took my E key! Our sound is e, like in Denmark."
+en,18-shanghai.arrive.01,So many lights! Shan's key shines in my claws now.,So many lights! Shan's key shines on my rope now.
+en,18-shanghai.won.04,Super! Safe travels on your long walk.,Super! Safe travels in your balloon.
+en,20-oslo.arrive.01,I'm fast. You're slow. Otto's key is mine!,I'm fast. Your balloon is slow. Otto's key is mine!
+en,20-oslo.arrive.02,Hey! My dad walks just fine.,Hey! Dad's balloon flies just fine.
+en,20-oslo.arrive.03,"Thank you, son. Old legs, but a good heart.","Thank you, son. An old balloon, but a good heart."
+en,23-prague.won.01,My castle key! You knocked it out of my claws!,My castle key! Your magnet pulled it away!
+en,24-hungary.key.01,"Those claws have my U key! Our sound is u, like in cup.","That bubble has my U key! Our sound is u, like in cup."
+en,33-yemen.won.01,My tower key! Knocked right out of my claws!,My tower key! Your magnet pulled it away!
+en,35-cook-islands.arrive.01,"Palm trees, blue water, and Brook's key in my claws.","Palm trees, blue water, and Brook's key on my hook."
+en,35-cook-islands.won.04,"Wonderful! Safe sailing. I mean, safe walking!","Wonderful! Safe sailing. I mean, safe flying!"
+en,37-mawlamyine.arrive.01,"Shiny pagodas, and Zaw's shiny key in my claws.","Shiny pagodas, and Zaw's shiny key in my net."
+en,39-bangkok.arrive.01,Busy city! Nobody saw me grab Pong's key.,Busy city! Nobody saw my scoop take Pong's key.
+en,39-bangkok.key.01,"The claws have right Shift! Our sound is ng, like in sing.","The scoop has right Shift! Our sound is ng, like in sing."
+ar,opening.film.17,ابقَ قربي. أمامنا مشي طويل.,ابقَ قربي. أمامنا رحلة طيران طويلة في المنطاد.
+ar,start.home.25,إذن هيا بنا. محطتنا الأولى هي فرنسا.,إذن هيا بنا. محطة المنطاد الأولى هي فرنسا.
+ar,01-france.arrive.03,هو يستطيع الطيران، ونحن نمشي. لكننا لا نستسلم أبدًا.,هو يستطيع الطيران، ونحن نلحقه في المنطاد. لكننا لا نستسلم أبدًا.
+ar,02-amsterdam.key.01,تلك المخالب خطفت مفتاح A الخاص بي! استمع إلى حرف a في Amsterdam، كما في cat.,ذلك الحبل خطف مفتاح A الخاص بي! استمع إلى حرف a في Amsterdam، كما في cat.
+ar,03-taiwan.arrive.01,أمسكتها! أنا أطير. أنتما تمشيان. أنا أفوز!,أمسكتها! أنا أطير. منطادكما بطيء. أنا أفوز!
+ar,03-taiwan.won.01,شرر! أنت فتحْت مخالبي! هذا ليس عدلًا!,شرر! مغناطيسك سحب مفتاحي بعيدًا! هذا ليس عدلًا!
+ar,05-japan.won.01,مستحيل! مخالبي فارغة! فارغة!,مستحيل! مخزني فارغ! فارغ!
+ar,14-denmark.key.01,تلك المخالب أخذت مفتاح E الخاص بي! صوتنا هو e، كما في Denmark.,تلك الوسادة اللاصقة أخذت مفتاح E الخاص بي! صوتنا هو e، كما في Denmark.
+ar,18-shanghai.arrive.01,هذا الكثير من الأضواء! مفتاح Shan يلمع الآن في مخالبي.,هذا الكثير من الأضواء! مفتاح Shan يلمع الآن على حبلي.
+ar,18-shanghai.won.04,رائع! سفرة سعيدة في مشيكما الطويل.,رائع! سفرة سعيدة في منطادكما.
+ar,20-oslo.arrive.01,أنا سريعة. أنتما بطيئان. مفتاح Otto لي!,أنا سريعة. منطادكما بطيء. مفتاح Otto لي!
+ar,20-oslo.arrive.02,يا! أبي يمشي بشكل جيد.,يا! منطاد أبي يطير بشكل جيد.
+ar,20-oslo.arrive.03,شكرًا يا بني. ساقان قديمتان، لكن قلب طيب.,شكرًا يا بني. منطاد قديم، لكن قلب طيب.
+ar,23-prague.won.01,مفتاح القلعة! أسقطتَه من مخالبي!,مفتاح القلعة! مغناطيسك سحبه بعيدًا!
+ar,24-hungary.key.01,تلك المخالب معها مفتاح U الخاص بي! صوتنا هو u، كما في cup.,تلك الفقاعة معها مفتاح U الخاص بي! صوتنا هو u، كما في cup.
+ar,33-yemen.won.01,مفتاح البرج! طُرح من مخالبي مباشرة!,مفتاح البرج! مغناطيسك سحبه بعيدًا!
+ar,35-cook-islands.arrive.01,أشجار نخيل، ماء أزرق، ومفتاح Brook في مخالبي.,أشجار نخيل، ماء أزرق، ومفتاح Brook على خطافي.
+ar,35-cook-islands.won.04,رائع! إبحار آمن. أقصد، مشيًا آمنًا!,رائع! إبحار آمن. أقصد، طيرانًا آمنًا!
+ar,37-mawlamyine.arrive.01,باغودات لامعة، ومفتاح Zaw اللامع في مخالبي.,باغودات لامعة، ومفتاح Zaw اللامع في شبكتي.
+ar,39-bangkok.arrive.01,مدينة مزدحمة! لم يرني أحد وأنا أخطف مفتاح Pong.,مدينة مزدحمة! لم يرَ أحد مغرفتي وهي تأخذ مفتاح Pong.
+ar,39-bangkok.key.01,المخالب معها Shift الأيمن! صوتنا هو ng، كما في sing.,المغرفة معها Shift الأيمن! صوتنا هو ng، كما في sing.
+de,opening.film.17,Bleib dicht bei mir. Wir haben einen langen Weg vor uns.,Bleib dicht bei mir. Wir haben einen langen Flug im Ballon vor uns.
+de,start.home.25,Dann lass uns gehen. Unser erster Halt ist Frankreich.,Dann lass uns gehen. Der erste Halt des Ballons ist Frankreich.
+de,01-france.arrive.03,"Es kann fliegen, und wir laufen. Aber wir geben nie auf.","Es kann fliegen, und wir folgen im Ballon. Aber wir geben nie auf."
+de,02-amsterdam.key.01,"Diese Krallen haben sich meine A-Taste geschnappt! Hör auf das a in Amsterdam, wie in cat.","Dieses Seil hat sich meine A-Taste geschnappt! Hör auf das a in Amsterdam, wie in cat."
+de,03-taiwan.arrive.01,Hab sie! Ich fliege. Ihr lauft. Ich gewinne!,Hab sie! Ich fliege. Euer Ballon ist langsam. Ich gewinne!
+de,03-taiwan.won.01,Funken! Du hast meine Krallen aufgebrochen! Das ist nicht fair!,Funken! Dein Magnet hat meine Taste weggezogen! Das ist nicht fair!
+de,05-japan.won.01,Unmöglich! Meine Krallen sind leer! Leer!,Unmöglich! Mein Laderaum ist leer! Leer!
+de,14-denmark.key.01,"Diese Krallen haben meine E-Taste genommen! Unser Laut ist e, wie in Denmark.","Dieses Klebepad hat meine E-Taste genommen! Unser Laut ist e, wie in Denmark."
+de,18-shanghai.arrive.01,So viele Lichter! Shans Taste glänzt jetzt in meinen Krallen.,So viele Lichter! Shans Taste glänzt jetzt an meinem Seil.
+de,18-shanghai.won.04,Super! Gute Reise auf eurem langen Weg.,Super! Gute Reise in eurem Ballon.
+de,20-oslo.arrive.01,Ich bin schnell. Ihr seid langsam. Ottos Taste gehört mir!,Ich bin schnell. Euer Ballon ist langsam. Ottos Taste gehört mir!
+de,20-oslo.arrive.02,Hey! Mein Papa läuft ganz gut.,Hey! Papas Ballon fliegt ganz gut.
+de,20-oslo.arrive.03,"Danke, Sohn. Alte Beine, aber ein gutes Herz.","Danke, Sohn. Ein alter Ballon, aber ein gutes Herz."
+de,23-prague.won.01,Meine Burg-Taste! Du hast sie aus meinen Krallen geschlagen!,Meine Burg-Taste! Dein Magnet hat sie weggezogen!
+de,24-hungary.key.01,"Diese Krallen haben meine U-Taste! Unser Laut ist u, wie in cup.","Diese Blase hat meine U-Taste! Unser Laut ist u, wie in cup."
+de,33-yemen.won.01,Meine Turm-Taste! Direkt aus meinen Krallen geschlagen!,Meine Turm-Taste! Dein Magnet hat sie weggezogen!
+de,35-cook-islands.arrive.01,"Palmen, blaues Wasser, und Brooks Taste in meinen Krallen.","Palmen, blaues Wasser, und Brooks Taste an meinem Haken."
+de,35-cook-islands.won.04,"Wunderbar! Gute Fahrt. Ich meine, gutes Gehen!","Wunderbar! Gute Fahrt. Ich meine, guten Flug!"
+de,37-mawlamyine.arrive.01,"Glänzende Pagoden, und Zaws glänzende Taste in meinen Krallen.","Glänzende Pagoden, und Zaws glänzende Taste in meinem Netz."
+de,39-bangkok.arrive.01,"Eine geschäftige Stadt! Niemand hat gesehen, wie ich Pongs Taste geschnappt habe.","Eine geschäftige Stadt! Niemand hat gesehen, wie meine Schaufel Pongs Taste genommen hat."
+de,39-bangkok.key.01,"Die Krallen haben die rechte Shift-Taste! Unser Laut ist ng, wie in sing.","Die Schaufel hat die rechte Shift-Taste! Unser Laut ist ng, wie in sing."
+es,opening.film.17,Quédate cerca de mí. Nos espera un largo camino a pie.,Quédate cerca de mí. Nos espera un largo vuelo en globo.
+es,start.home.25,Pues vamos. Nuestra primera parada es Francia.,Pues vamos. La primera parada del globo es Francia.
+es,01-france.arrive.03,"Él puede volar, y nosotros caminamos. Pero nunca nos rendimos.","Él puede volar, y nosotros lo seguimos en globo. Pero nunca nos rendimos."
+es,02-amsterdam.key.01,"¡Esas garras se llevaron mi tecla A! Escucha la a de Amsterdam, como en cat.","¡Esa cuerda se llevó mi tecla A! Escucha la a de Amsterdam, como en cat."
+es,03-taiwan.arrive.01,¡La tengo! Yo vuelo. Ustedes caminan. ¡Yo gano!,¡La tengo! Yo vuelo. Su globo es lento. ¡Yo gano!
+es,03-taiwan.won.01,¡Chispas! ¡Me has abierto las garras! ¡Esto no es justo!,¡Chispas! ¡Tu imán me arrancó la tecla! ¡Esto no es justo!
+es,05-japan.won.01,¡Imposible! ¡Mis garras están vacías! ¡Vacías!,¡Imposible! ¡Mi compartimento está vacío! ¡Vacío!
+es,14-denmark.key.01,"¡Esas garras se llevaron mi tecla E! Nuestro sonido es e, como en Denmark.","¡Esa almohadilla pegajosa se llevó mi tecla E! Nuestro sonido es e, como en Denmark."
+es,18-shanghai.arrive.01,¡Cuántas luces! La tecla de Shan brilla ahora en mis garras.,¡Cuántas luces! La tecla de Shan brilla ahora en mi cuerda.
+es,18-shanghai.won.04,¡Súper! Buen viaje en su largo camino.,¡Súper! Buen viaje en su globo.
+es,20-oslo.arrive.01,Yo soy rápida. Ustedes son lentos. ¡La tecla de Otto es mía!,Yo soy rápida. Su globo es lento. ¡La tecla de Otto es mía!
+es,20-oslo.arrive.02,¡Oye! Mi papá camina muy bien.,¡Oye! El globo de papá vuela muy bien.
+es,20-oslo.arrive.03,"Gracias, hijo. Piernas viejas, pero un buen corazón.","Gracias, hijo. Un globo viejo, pero un buen corazón."
+es,23-prague.won.01,¡Mi tecla del castillo! ¡La sacaste de mis garras!,¡Mi tecla del castillo! ¡Tu imán me la arrancó!
+es,24-hungary.key.01,"¡Esas garras tienen mi tecla U! Nuestro sonido es u, como en cup.","¡Esa burbuja tiene mi tecla U! Nuestro sonido es u, como en cup."
+es,33-yemen.won.01,¡Mi tecla de la torre! ¡Me la han sacado de las garras!,¡Mi tecla de la torre! ¡Tu imán me la arrancó!
+es,35-cook-islands.arrive.01,"Palmeras, agua azul, y la tecla de Brook en mis garras.","Palmeras, agua azul, y la tecla de Brook en mi gancho."
+es,35-cook-islands.won.04,"¡Maravilloso! Buen viaje por el mar. ¡Quiero decir, buen caminar!","¡Maravilloso! Buen viaje por el mar. ¡Quiero decir, buen vuelo!"
+es,37-mawlamyine.arrive.01,"Pagodas brillantes, y la tecla brillante de Zaw en mis garras.","Pagodas brillantes, y la tecla brillante de Zaw en mi red."
+es,39-bangkok.arrive.01,¡Ciudad ajetreada! Nadie me vio agarrar la tecla de Pong.,¡Ciudad ajetreada! Nadie vio a mi pala llevarse la tecla de Pong.
+es,39-bangkok.key.01,"¡Las garras tienen el Shift derecho! Nuestro sonido es ng, como en sing.","¡La pala tiene el Shift derecho! Nuestro sonido es ng, como en sing."
+fr,opening.film.17,Reste près de moi. On a une longue marche devant nous.,Reste près de moi. On a un long vol en montgolfière devant nous.
+fr,start.home.25,"Alors, allons-y. Notre première étape, c'est la France.","Alors, allons-y. La première étape de la montgolfière, c'est la France."
+fr,01-france.arrive.03,"Lui, il vole, et nous, on marche. Mais on n'abandonne jamais.","Lui, il vole, et nous, on le suit en montgolfière. Mais on n'abandonne jamais."
+fr,02-amsterdam.key.01,"Ces griffes ont attrapé ma touche A ! Écoute le a de Amsterdam, comme dans cat.","Cette corde a attrapé ma touche A ! Écoute le a de Amsterdam, comme dans cat."
+fr,03-taiwan.arrive.01,"Je l'ai ! Moi, je vole. Vous, vous marchez. Je gagne !","Je l'ai ! Moi, je vole. Votre montgolfière est lente. Je gagne !"
+fr,03-taiwan.won.01,Des étincelles ! Tu m'as écarté les griffes ! C'est pas juste !,Des étincelles ! Ton aimant m'a arraché ma touche ! C'est pas juste !
+fr,05-japan.won.01,Impossible ! Mes griffes sont vides ! Vides !,Impossible ! Ma soute est vide ! Vide !
+fr,14-denmark.key.01,"Ces griffes ont pris ma touche E ! Notre son, c'est e, comme dans Denmark.","Ce tampon collant a pris ma touche E ! Notre son, c'est e, comme dans Denmark."
+fr,18-shanghai.arrive.01,Que de lumières ! La touche de Shan brille maintenant dans mes griffes.,Que de lumières ! La touche de Shan brille maintenant au bout de ma corde.
+fr,18-shanghai.won.04,Super ! Bon voyage pour votre longue marche.,Super ! Bon voyage dans votre montgolfière.
+fr,20-oslo.arrive.01,"Moi, je suis rapide. Vous, vous êtes lents. La touche d'Otto est à moi !","Moi, je suis rapide. Votre montgolfière est lente. La touche d'Otto est à moi !"
+fr,20-oslo.arrive.02,Hé ! Mon papa marche très bien.,Hé ! La montgolfière de papa vole très bien.
+fr,20-oslo.arrive.03,"Merci, mon fils. De vieilles jambes, mais un bon cœur.","Merci, mon fils. Une vieille montgolfière, mais un bon cœur."
+fr,23-prague.won.01,Ma touche du château ! Tu l'as fait tomber de mes griffes !,Ma touche du château ! Ton aimant me l'a arrachée !
+fr,24-hungary.key.01,"Ces griffes ont ma touche U ! Notre son, c'est u, comme dans cup.","Cette bulle a ma touche U ! Notre son, c'est u, comme dans cup."
+fr,33-yemen.won.01,Ma touche de la tour ! Tombée tout droit de mes griffes !,Ma touche de la tour ! Ton aimant me l'a arrachée !
+fr,35-cook-islands.arrive.01,"Des palmiers, de l'eau bleue, et la touche de Brook dans mes griffes.","Des palmiers, de l'eau bleue, et la touche de Brook à mon crochet."
+fr,35-cook-islands.won.04,"Merveilleux ! Bon vent. Je veux dire, bonne marche !","Merveilleux ! Bon vent. Je veux dire, bon vol !"
+fr,37-mawlamyine.arrive.01,"Des pagodes brillantes, et la touche brillante de Zaw dans mes griffes.","Des pagodes brillantes, et la touche brillante de Zaw dans mon filet."
+fr,39-bangkok.arrive.01,Quelle ville animée ! Personne ne m'a vue attraper la touche de Pong.,Quelle ville animée ! Personne n'a vu ma pelle prendre la touche de Pong.
+fr,39-bangkok.key.01,"Les griffes ont le Shift droit ! Notre son, c'est ng, comme dans sing.","La pelle a le Shift droit ! Notre son, c'est ng, comme dans sing."
+hi,opening.film.17,मेरे पास रहना। हमारे आगे लंबी पैदल यात्रा है।,मेरे पास रहना। हमारे आगे गुब्बारे में लंबी उड़ान है।
+hi,start.home.25,तो चलो। हमारी पहली जगह फ़्रांस है।,तो चलो। गुब्बारे की पहली जगह फ़्रांस है।
+hi,01-france.arrive.03,"वह उड़ सकता है, और हम पैदल चलते हैं। लेकिन हम कभी हार नहीं मानते।","वह उड़ सकता है, और हम गुब्बारे में उसका पीछा करते हैं। लेकिन हम कभी हार नहीं मानते।"
+hi,02-amsterdam.key.01,"उन पंजों ने मेरी A कुंजी छीन ली! Amsterdam में a की ध्वनि सुनो, जैसे cat में।","उस रस्सी ने मेरी A कुंजी छीन ली! Amsterdam में a की ध्वनि सुनो, जैसे cat में।"
+hi,03-taiwan.arrive.01,मिल गई! मैं उड़ती हूँ। तुम चलते हो। मैं जीती!,मिल गई! मैं उड़ती हूँ। तुम्हारा गुब्बारा धीमा है। मैं जीती!
+hi,03-taiwan.won.01,चिंगारियाँ! तुमने मेरे पंजे खोल दिए! यह नाइंसाफी है!,चिंगारियाँ! तुम्हारे चुंबक ने मेरी कुंजी खींच ली! यह नाइंसाफी है!
+hi,05-japan.won.01,असंभव! मेरे पंजे खाली हैं! खाली!,असंभव! मेरा डिब्बा खाली है! खाली!
+hi,14-denmark.key.01,"उन पंजों ने मेरी E कुंजी ले ली! हमारी ध्वनि e है, Denmark की तरह।","उस चिपचिपे पैड ने मेरी E कुंजी ले ली! हमारी ध्वनि e है, Denmark की तरह।"
+hi,18-shanghai.arrive.01,कितनी रोशनियाँ! Shan की कुंजी अब मेरे पंजों में चमक रही है।,कितनी रोशनियाँ! Shan की कुंजी अब मेरी रस्सी पर चमक रही है।
+hi,18-shanghai.won.04,सुपर! अपनी लंबी यात्रा पर सुरक्षित रहो।,सुपर! अपने गुब्बारे में सुरक्षित रहो।
+hi,20-oslo.arrive.01,मैं तेज़ हूँ। तुम धीमे हो। Otto की कुंजी मेरी है!,मैं तेज़ हूँ। तुम्हारा गुब्बारा धीमा है। Otto की कुंजी मेरी है!
+hi,20-oslo.arrive.02,अरे! मेरे पापा ठीक चलते हैं।,अरे! पापा का गुब्बारा ठीक उड़ता है।
+hi,20-oslo.arrive.03,"धन्यवाद, बेटा। पुराने पैर, लेकिन अच्छा दिल।","धन्यवाद, बेटा। पुराना गुब्बारा, लेकिन अच्छा दिल।"
+hi,23-prague.won.01,मेरी महल कुंजी! तुमने उसे मेरे पंजों से गिरा दिया!,मेरी महल कुंजी! तुम्हारे चुंबक ने उसे खींच लिया!
+hi,24-hungary.key.01,"उन पंजों के पास मेरी U कुंजी है! हमारी ध्वनि u है, cup की तरह।","उस बुलबुले में मेरी U कुंजी है! हमारी ध्वनि u है, cup की तरह।"
+hi,33-yemen.won.01,मेरी टॉवर कुंजी! मेरे पंजों से ठीक निकल गई!,मेरी टॉवर कुंजी! तुम्हारे चुंबक ने उसे खींच लिया!
+hi,35-cook-islands.arrive.01,"ताड़ के पेड़, नीला पानी, और मेरे पंजों में Brook की कुंजी।","ताड़ के पेड़, नीला पानी, और मेरे हुक पर Brook की कुंजी।"
+hi,35-cook-islands.won.04,"शानदार! सुरक्षित यात्रा। मेरा मतलब, सुरक्षित चलना!","शानदार! सुरक्षित यात्रा। मेरा मतलब, सुरक्षित उड़ान!"
+hi,37-mawlamyine.arrive.01,"चमकदार पगोडा, और मेरे पंजों में Zaw की चमकदार कुंजी।","चमकदार पगोडा, और मेरे जाल में Zaw की चमकदार कुंजी।"
+hi,39-bangkok.arrive.01,व्यस्त शहर! किसी ने मुझे Pong की कुंजी झपटते नहीं देखा।,व्यस्त शहर! किसी ने मेरी करछी को Pong की कुंजी उठाते नहीं देखा।
+hi,39-bangkok.key.01,"पंजों के पास दायाँ Shift है! हमारी ध्वनि ng है, sing की तरह।","करछी के पास दायाँ Shift है! हमारी ध्वनि ng है, sing की तरह।"
+id,opening.film.17,Tetap dekat dengan Ayah. Kita masih harus berjalan jauh.,Tetap dekat dengan Ayah. Kita masih harus terbang jauh dengan balon.
+id,start.home.25,"Kalau begitu, ayo. Pemberhentian pertama kita adalah Prancis.","Kalau begitu, ayo. Pemberhentian pertama balon kita adalah Prancis."
+id,01-france.arrive.03,"Dia bisa terbang, kita berjalan kaki. Tapi kita tidak pernah menyerah.","Dia bisa terbang, kita mengikutinya dengan balon. Tapi kita tidak pernah menyerah."
+id,02-amsterdam.key.01,"Cakar itu meraih tombol A saya! Dengarkan bunyi a dalam Amsterdam, seperti dalam cat.","Tali itu mengambil tombol A saya! Dengarkan bunyi a dalam Amsterdam, seperti dalam cat."
+id,03-taiwan.arrive.01,Dapat! Aku terbang. Kalian berjalan. Aku menang!,Dapat! Aku terbang. Balon kalian lambat. Aku menang!
+id,03-taiwan.won.01,Percikan! Kamu mencongkel cakarku sampai terbuka! Ini tidak adil!,Percikan! Magnetmu menarik tombolku! Ini tidak adil!
+id,05-japan.won.01,Tidak mungkin! Cakarku kosong! Kosong!,Tidak mungkin! Wadahku kosong! Kosong!
+id,14-denmark.key.01,"Cakar itu mengambil tombol E-ku! Bunyi kita adalah e, seperti dalam Denmark.","Bantalan lengket itu mengambil tombol E-ku! Bunyi kita adalah e, seperti dalam Denmark."
+id,18-shanghai.arrive.01,Banyak sekali lampu! Tombol Shan sekarang berkilau di cakarku.,Banyak sekali lampu! Tombol Shan sekarang berkilau di taliku.
+id,18-shanghai.won.04,Super! Selamat jalan di perjalanan panjangmu.,Super! Selamat jalan dengan balonmu.
+id,20-oslo.arrive.01,Aku cepat. Kalian lambat. Tombol Otto milikku!,Aku cepat. Balon kalian lambat. Tombol Otto milikku!
+id,20-oslo.arrive.02,Hei! Ayahku berjalan baik-baik saja.,Hei! Balon Ayah terbang baik-baik saja.
+id,20-oslo.arrive.03,"Terima kasih, Nak. Kaki sudah tua, tapi hati yang baik.","Terima kasih, Nak. Balon sudah tua, tapi hati yang baik."
+id,23-prague.won.01,Tombol kastilku! Kamu menjatuhkannya dari cakarku!,Tombol kastilku! Magnetmu menariknya!
+id,24-hungary.key.01,"Cakar itu punya tombol U-ku! Bunyi kita adalah u, seperti dalam cup.","Gelembung itu menyimpan tombol U-ku! Bunyi kita adalah u, seperti dalam cup."
+id,33-yemen.won.01,Tombol menaraku! Terjatuh dari cakarku!,Tombol menaraku! Magnetmu menariknya!
+id,35-cook-islands.arrive.01,"Pohon palem, air biru, dan tombol Brook di cakarku.","Pohon palem, air biru, dan tombol Brook di kaitku."
+id,35-cook-islands.won.04,"Luar biasa! Berlayar yang aman. Maksudku, jalan yang aman!","Luar biasa! Berlayar yang aman. Maksudku, terbang yang aman!"
+id,37-mawlamyine.arrive.01,"Pagoda berkilau, dan tombol berkilau Zaw di cakarku.","Pagoda berkilau, dan tombol berkilau Zaw di jaringku."
+id,39-bangkok.arrive.01,Kota yang sibuk! Tidak ada yang melihat aku meraih tombol Pong.,Kota yang sibuk! Tidak ada yang melihat sekopku mengambil tombol Pong.
+id,39-bangkok.key.01,"Cakar itu punya Shift kanan! Bunyi kita adalah ng, seperti dalam sing.","Sekop itu punya Shift kanan! Bunyi kita adalah ng, seperti dalam sing."
+it,opening.film.17,Resta vicino a me. Ci aspetta una lunga camminata.,Resta vicino a me. Ci aspetta un lungo volo in mongolfiera.
+it,start.home.25,Allora andiamo. La nostra prima tappa è la Francia.,Allora andiamo. La prima tappa della mongolfiera è la Francia.
+it,01-france.arrive.03,"Lui vola, e noi camminiamo. Però non ci arrendiamo mai.","Lui vola, e noi lo seguiamo in mongolfiera. Però non ci arrendiamo mai."
+it,02-amsterdam.key.01,"Quegli artigli hanno afferrato il mio tasto A! Ascolta la a di Amsterdam, come in cat.","Quella corda ha preso il mio tasto A! Ascolta la a di Amsterdam, come in cat."
+it,03-taiwan.arrive.01,Presa! Io volo. Voi camminate. Vinco io!,Presa! Io volo. La vostra mongolfiera è lenta. Vinco io!
+it,03-taiwan.won.01,Scintille! Mi hai scostato gli artigli! Non è giusto!,Scintille! La tua calamita mi ha strappato via il tasto! Non è giusto!
+it,05-japan.won.01,Impossibile! I miei artigli sono vuoti! Vuoti!,Impossibile! La mia stiva è vuota! Vuota!
+it,14-denmark.key.01,"Quegli artigli hanno preso il mio tasto E! Il nostro suono è e, come in Denmark.","Quel tampone appiccicoso ha preso il mio tasto E! Il nostro suono è e, come in Denmark."
+it,18-shanghai.arrive.01,Quante luci! Il tasto di Shan brilla ora nei miei artigli.,Quante luci! Il tasto di Shan brilla ora sulla mia corda.
+it,18-shanghai.won.04,Super! Buon viaggio per la vostra lunga camminata.,Super! Buon viaggio nella vostra mongolfiera.
+it,20-oslo.arrive.01,Io sono veloce. Voi siete lenti. Il tasto di Otto è mio!,Io sono veloce. La vostra mongolfiera è lenta. Il tasto di Otto è mio!
+it,20-oslo.arrive.02,Ehi! Mio papà cammina benissimo.,Ehi! La mongolfiera di papà vola benissimo.
+it,20-oslo.arrive.03,"Grazie, figlio. Gambe vecchie, ma un buon cuore.","Grazie, figlio. Una mongolfiera vecchia, ma un buon cuore."
+it,23-prague.won.01,Il mio tasto del castello! L'hai fatto cadere dai miei artigli!,Il mio tasto del castello! La tua calamita me l'ha strappato via!
+it,24-hungary.key.01,"Quegli artigli hanno il mio tasto U! Il nostro suono è u, come in cup.","Quella bolla ha il mio tasto U! Il nostro suono è u, come in cup."
+it,33-yemen.won.01,Il mio tasto della torre! Saltato via dai miei artigli!,Il mio tasto della torre! La tua calamita me l'ha strappato via!
+it,35-cook-islands.arrive.01,"Palme, acqua blu, e il tasto di Brook nei miei artigli.","Palme, acqua blu, e il tasto di Brook sul mio gancio."
+it,35-cook-islands.won.04,"Meraviglioso! Buona navigazione. Voglio dire, buon cammino!","Meraviglioso! Buona navigazione. Voglio dire, buon volo!"
+it,37-mawlamyine.arrive.01,"Pagode lucenti, e il tasto lucente di Zaw nei miei artigli.","Pagode lucenti, e il tasto lucente di Zaw nella mia rete."
+it,39-bangkok.arrive.01,Città trafficata! Nessuno mi ha visto afferrare il tasto di Pong.,Città trafficata! Nessuno ha visto la mia paletta prendere il tasto di Pong.
+it,39-bangkok.key.01,"Gli artigli hanno lo Shift destro! Il nostro suono è ng, come in sing.","La paletta ha lo Shift destro! Il nostro suono è ng, come in sing."
+ja,opening.film.17,そばを離れるなよ。これから長い歩きになる。,そばを離れるなよ。これから気球で長い空の旅になる。
+ja,start.home.25,それじゃあ行こう。最初の行き先はフランスだよ。,それじゃあ行こう。気球の最初の行き先はフランスだよ。
+ja,01-france.arrive.03,あっちは飛べるし、僕たちは歩く。それでも、あきらめない。,あっちは飛べるし、僕たちは気球で追いかける。それでも、あきらめない。
+ja,02-amsterdam.key.01,あのツメが、私の A キーを掴んでいったの！ Amsterdam の a の音を聞いて。cat の a と同じよ。,あのロープが、私の A キーを持っていったの！ Amsterdam の a の音を聞いて。cat の a と同じよ。
+ja,03-taiwan.arrive.01,もらった！私は飛ぶ。あなたたちは歩く。私の勝ち！,もらった！私は飛ぶ。あなたたちの気球はのろい。私の勝ち！
+ja,03-taiwan.won.01,火花が！ツメをこじ開けた！ずるい！,火花が！あなたの磁石が私のキーを引っぱっていった！ずるい！
+ja,05-japan.won.01,ありえない！ツメが空っぽだ！空っぽだ！,ありえない！荷物入れが空っぽだ！空っぽだ！
+ja,14-denmark.key.01,あのツメが私の E キーを持っていった！私たちの音は e、Denmark みたいに。,あのベタベタのパッドが私の E キーを持っていった！私たちの音は e、Denmark みたいに。
+ja,18-shanghai.arrive.01,光がたくさん！Shan のキーが、今、私のツメの中で光っているよ。,光がたくさん！Shan のキーが、今、私のロープで光っているよ。
+ja,18-shanghai.won.04,すごい！長い道、気をつけて旅してね。,すごい！気球の旅、気をつけてね。
+ja,20-oslo.arrive.01,私は速い。あなたたちは遅い。Otto のキーは私のものだよ！,私は速い。あなたたちの気球は遅い。Otto のキーは私のものだよ！
+ja,20-oslo.arrive.02,ちょっと！お父さんは、ちゃんと歩けるよ。,ちょっと！お父さんの気球は、ちゃんと飛べるよ。
+ja,20-oslo.arrive.03,ありがとう。足は古いけど、心はいいんだよ。,ありがとう。気球は古いけど、心はいいんだよ。
+ja,23-prague.won.01,私の城のキー！ツメから叩き落としたね！,私の城のキー！あなたの磁石が引っぱっていった！
+ja,24-hungary.key.01,あのツメが僕の U キーを持っている！私たちの音は u、cup みたいに。,あの泡の中に僕の U キーがある！私たちの音は u、cup みたいに。
+ja,33-yemen.won.01,私の塔のキー！ツメから、ぽんと落ちた！,私の塔のキー！あなたの磁石が引っぱっていった！
+ja,35-cook-islands.arrive.01,ヤシの木、青い海、それにツメの中の Brook のキー。,ヤシの木、青い海、それにフックにかかった Brook のキー。
+ja,35-cook-islands.won.04,すばらしい！安全な航海を。いや、安全な歩きを！,すばらしい！安全な航海を。いや、安全な空の旅を！
+ja,37-mawlamyine.arrive.01,光るパゴダ、それにツメの中の Zaw の光るキー。,光るパゴダ、それに網の中の Zaw の光るキー。
+ja,39-bangkok.arrive.01,忙しい街！誰も、私が Pong のキーをつかむのを見なかった。,忙しい街！誰も、私のスコップが Pong のキーをすくうのを見なかった。
+ja,39-bangkok.key.01,ツメが右の Shift を持っているよ！私たちの音は ng、sing みたいに。,スコップが右の Shift を持っているよ！私たちの音は ng、sing みたいに。
+ko,opening.film.17,내 옆에 꼭 붙어 있어. 앞으로 한참을 걸어야 해.,내 옆에 꼭 붙어 있어. 앞으로 열기구를 타고 한참을 날아가야 해.
+ko,start.home.25,그럼 가자. 첫 번째 정류장은 프랑스야.,그럼 가자. 열기구의 첫 번째 정류장은 프랑스야.
+ko,01-france.arrive.03,"저쪽은 날고, 우리는 걷지. 그래도 우리는 포기하지 않아.","저쪽은 날고, 우리는 열기구로 따라가지. 그래도 우리는 포기하지 않아."
+ko,02-amsterdam.key.01,그 집게가 제 A 키를 잡아 갔어요! Amsterdam의 a 소리를 들어 보세요. cat에서처럼요.,그 밧줄이 제 A 키를 가져갔어요! Amsterdam의 a 소리를 들어 보세요. cat에서처럼요.
+ko,03-taiwan.arrive.01,잡았다! 나는 날아. 너희는 걸어. 내가 이겼어!,잡았다! 나는 날아. 너희 열기구는 느려. 내가 이겼어!
+ko,03-taiwan.won.01,스파크가! 집게를 억지로 벌렸잖아! 불공평해!,스파크가! 네 자석이 내 키를 끌어가 버렸잖아! 불공평해!
+ko,05-japan.won.01,말도 안 돼! 집게가 비었어! 비었다고!,말도 안 돼! 내 짐칸이 비었어! 비었다고!
+ko,14-denmark.key.01,"그 발톱이 내 E 키를 가져갔어! 우리 소리는 e, Denmark에서처럼.","그 끈끈이 패드가 내 E 키를 가져갔어! 우리 소리는 e, Denmark에서처럼."
+ko,18-shanghai.arrive.01,불이 정말 많아! Shan의 키가 이제 내 발톱 안에서 빛나.,불이 정말 많아! Shan의 키가 이제 내 밧줄에서 빛나.
+ko,18-shanghai.won.04,"최고야! 긴 길, 안전하게 여행해.","최고야! 열기구 여행, 안전하게 해."
+ko,20-oslo.arrive.01,나는 빨라. 너희는 느려. Otto의 키는 내 거야!,나는 빨라. 너희 열기구는 느려. Otto의 키는 내 거야!
+ko,20-oslo.arrive.02,야! 우리 아빠는 잘 걸어.,야! 아빠 열기구는 잘 날아.
+ko,20-oslo.arrive.03,"고마워, 아들아. 다리는 늙었지만, 마음은 좋아.","고마워, 아들아. 열기구는 낡았지만, 마음은 좋아."
+ko,23-prague.won.01,내 성 키! 발톱에서 쳐냈잖아!,내 성 키! 네 자석이 끌어가 버렸잖아!
+ko,24-hungary.key.01,"그 발톱이 내 U 키를 갖고 있어! 우리 소리는 u, cup에서처럼.","그 방울 안에 내 U 키가 있어! 우리 소리는 u, cup에서처럼."
+ko,33-yemen.won.01,내 탑 키! 집게에서 딱 떨어졌어!,내 탑 키! 네 자석이 끌어가 버렸잖아!
+ko,35-cook-islands.arrive.01,"야자수, 푸른 물, 그리고 내 집게 안의 Brook의 키.","야자수, 푸른 물, 그리고 내 갈고리에 걸린 Brook의 키."
+ko,35-cook-islands.won.04,"훌륭해! 항해 조심해. 아니, 걷기 조심해!","훌륭해! 항해 조심해. 아니, 비행 조심해!"
+ko,37-mawlamyine.arrive.01,"반짝이는 파고다, 그리고 내 집게 안의 Zaw의 반짝이는 키.","반짝이는 파고다, 그리고 내 그물 안의 Zaw의 반짝이는 키."
+ko,39-bangkok.arrive.01,바쁜 도시! 아무도 내가 Pong의 키를 잡는 걸 못 봤어.,바쁜 도시! 아무도 내 국자가 Pong의 키를 가져가는 걸 못 봤어.
+ko,39-bangkok.key.01,"집게가 오른쪽 Shift를 가지고 있어! 우리 소리는 ng, sing에서처럼.","국자가 오른쪽 Shift를 가지고 있어! 우리 소리는 ng, sing에서처럼."
+pl,opening.film.17,Trzymaj się blisko mnie. Czeka nas długa droga pieszo.,Trzymaj się blisko mnie. Czeka nas długi lot balonem.
+pl,start.home.25,W takim razie chodźmy. Nasz pierwszy przystanek to Francja.,W takim razie chodźmy. Pierwszy przystanek balonu to Francja.
+pl,01-france.arrive.03,"Ono lata, a my chodzimy. Ale nigdy się nie poddajemy.","Ono lata, a my lecimy za nim balonem. Ale nigdy się nie poddajemy."
+pl,02-amsterdam.key.01,"Te szpony zgarnęły mój klawisz A! Posłuchaj a w Amsterdam, tak jak w cat.","Ta lina zgarnęła mój klawisz A! Posłuchaj a w Amsterdam, tak jak w cat."
+pl,03-taiwan.arrive.01,Mam! Ja latam. Wy chodzicie. Ja wygrywam!,Mam! Ja latam. Wasz balon jest wolny. Ja wygrywam!
+pl,03-taiwan.won.01,Iskry! Rozwarłeś moje szpony! To nie fair!,Iskry! Twój magnes wyciągnął mi klawisz! To nie fair!
+pl,05-japan.won.01,Niemożliwe! Moje szpony są puste! Puste!,Niemożliwe! Mój schowek jest pusty! Puste!
+pl,14-denmark.key.01,"Te szpony zabrały mój klawisz E! Nasz dźwięk to e, jak w Denmark.","Ta lepka podkładka zabrała mój klawisz E! Nasz dźwięk to e, jak w Denmark."
+pl,18-shanghai.arrive.01,Ile świateł! Klawisz Shana świeci teraz w moich szponach.,Ile świateł! Klawisz Shana świeci teraz na mojej linie.
+pl,18-shanghai.won.04,Super! Szczęśliwej podróży w tę długą drogę.,Super! Szczęśliwej podróży balonem.
+pl,20-oslo.arrive.01,Ja jestem szybka. Wy jesteście wolni. Klawisz Otto jest mój!,Ja jestem szybka. Wasz balon jest wolny. Klawisz Otto jest mój!
+pl,20-oslo.arrive.02,Hej! Mój tata chodzi jak trzeba.,Hej! Balon taty lata jak trzeba.
+pl,20-oslo.arrive.03,"Dziękuję, synku. Stare nogi, ale dobre serce.","Dziękuję, synku. Stary balon, ale dobre serce."
+pl,23-prague.won.01,Mój zamkowy klawisz! Wybijałeś go z moich szponów!,Mój zamkowy klawisz! Twój magnes go wyciągnął!
+pl,24-hungary.key.01,"Te szpony mają mój klawisz U! Nasz dźwięk to u, jak w cup.","Ta bańka ma mój klawisz U! Nasz dźwięk to u, jak w cup."
+pl,33-yemen.won.01,Mój wieżowy klawisz! Wybity prosto z moich szponów!,Mój wieżowy klawisz! Twój magnes go wyciągnął!
+pl,35-cook-islands.arrive.01,"Palmy, błękitna woda i klawisz Brook w moich szponach.","Palmy, błękitna woda i klawisz Brook na moim haku."
+pl,35-cook-islands.won.04,"Wspaniale! Bezpiecznego żeglowania. To znaczy, bezpiecznego chodzenia!","Wspaniale! Bezpiecznego żeglowania. To znaczy, bezpiecznego lotu!"
+pl,37-mawlamyine.arrive.01,Lśniące pagody i lśniący klawisz Zaw w moich szponach.,Lśniące pagody i lśniący klawisz Zaw w mojej sieci.
+pl,39-bangkok.arrive.01,"Tłoczne miasto! Nikt nie widział, jak chwytam klawisz Pong.","Tłoczne miasto! Nikt nie widział, jak moja szufelka zabiera klawisz Pong."
+pl,39-bangkok.key.01,"Szpony mają prawy Shift! Nasz dźwięk to ng, jak w sing.","Szufelka ma prawy Shift! Nasz dźwięk to ng, jak w sing."
+pt-BR,opening.film.17,Fique pertinho de mim. Temos uma longa caminhada pela frente.,Fique pertinho de mim. Temos um longo voo de balão pela frente.
+pt-BR,start.home.25,Então vamos. Nossa primeira parada é a França.,Então vamos. A primeira parada do balão é a França.
+pt-BR,01-france.arrive.03,"Ele voa, e a gente anda. Mas a gente nunca desiste.","Ele voa, e a gente segue de balão. Mas a gente nunca desiste."
+pt-BR,02-amsterdam.key.01,"Aquelas garras pegaram a minha tecla A! Escute o a de Amsterdam, como em cat.","Aquela corda pegou a minha tecla A! Escute o a de Amsterdam, como em cat."
+pt-BR,03-taiwan.arrive.01,Peguei! Eu voo. Vocês andam. Eu ganho!,Peguei! Eu voo. O balão de vocês é lento. Eu ganho!
+pt-BR,03-taiwan.won.01,Faíscas! Você abriu as minhas garras! Isso não é justo!,Faíscas! O seu ímã puxou a minha tecla! Isso não é justo!
+pt-BR,05-japan.won.01,Impossível! Minhas garras estão vazias! Vazias!,Impossível! Meu compartimento está vazio! Vazio!
+pt-BR,14-denmark.key.01,"Aquelas garras levaram a minha tecla E! Nosso som é e, como em Denmark.","Aquela almofada grudenta levou a minha tecla E! Nosso som é e, como em Denmark."
+pt-BR,18-shanghai.arrive.01,Quantas luzes! A tecla do Shan brilha agora nas minhas garras.,Quantas luzes! A tecla do Shan brilha agora na minha corda.
+pt-BR,18-shanghai.won.04,Super! Boa viagem nessa caminhada longa.,Super! Boa viagem nesse balão.
+pt-BR,20-oslo.arrive.01,Eu sou rápida. Vocês são lentos. A tecla do Otto é minha!,Eu sou rápida. O balão de vocês é lento. A tecla do Otto é minha!
+pt-BR,20-oslo.arrive.02,Ei! Meu pai anda bem sim.,Ei! O balão do pai voa bem sim.
+pt-BR,20-oslo.arrive.03,"Obrigado, filho. Pernas velhas, mas um bom coração.","Obrigado, filho. Um balão velho, mas um bom coração."
+pt-BR,23-prague.won.01,A minha tecla do castelo! Você derrubou ela das minhas garras!,A minha tecla do castelo! O seu ímã puxou ela!
+pt-BR,24-hungary.key.01,"Aquelas garras têm a minha tecla U! Nosso som é u, como em cup.","Aquela bolha tem a minha tecla U! Nosso som é u, como em cup."
+pt-BR,33-yemen.won.01,A minha tecla da torre! Derrubada bem das minhas garras!,A minha tecla da torre! O seu ímã puxou ela!
+pt-BR,35-cook-islands.arrive.01,"Palmeiras, água azul, e a tecla do Brook nas minhas garras.","Palmeiras, água azul, e a tecla do Brook no meu gancho."
+pt-BR,35-cook-islands.won.04,"Maravilhoso! Boa navegação. Quer dizer, boa caminhada!","Maravilhoso! Boa navegação. Quer dizer, bom voo!"
+pt-BR,37-mawlamyine.arrive.01,"Pagodes brilhantes, e a tecla brilhante do Zaw nas minhas garras.","Pagodes brilhantes, e a tecla brilhante do Zaw na minha rede."
+pt-BR,39-bangkok.arrive.01,Cidade movimentada! Ninguém me viu agarrar a tecla do Pong.,Cidade movimentada! Ninguém viu a minha pá pegar a tecla do Pong.
+pt-BR,39-bangkok.key.01,"As garras têm o Shift direito! Nosso som é ng, como em sing.","A pá tem o Shift direito! Nosso som é ng, como em sing."
+tr,opening.film.17,Yanımda kal. Önümüzde uzun bir yürüyüş var.,Yanımda kal. Önümüzde uzun bir balon uçuşu var.
+tr,start.home.25,O zaman gidelim. İlk durağımız Fransa.,O zaman gidelim. Balonun ilk durağı Fransa.
+tr,01-france.arrive.03,"O uçabiliyor, biz yürüyoruz. Ama asla vazgeçmeyiz.","O uçabiliyor, biz de balonla peşinden gidiyoruz. Ama asla vazgeçmeyiz."
+tr,02-amsterdam.key.01,"O pençeler A tuşumu kaptı! Amsterdam'daki a sesini dinle, cat'teki gibi.","O ip A tuşumu kaptı! Amsterdam'daki a sesini dinle, cat'teki gibi."
+tr,03-taiwan.arrive.01,Aldım! Ben uçarım. Siz yürürsünüz. Ben kazanırım!,Aldım! Ben uçarım. Balonunuz yavaş. Ben kazanırım!
+tr,03-taiwan.won.01,Kıvılcımlar! Pençelerimi araladın! Bu haksızlık!,Kıvılcımlar! Mıknatısın tuşumu çekip aldı! Bu haksızlık!
+tr,05-japan.won.01,İmkansız! Pençelerim boş! Boş!,İmkansız! Yük bölmem boş! Boş!
+tr,14-denmark.key.01,"O pençeler E tuşumu aldı! Sesimiz e, Denmark'teki gibi.","O yapışkan ped E tuşumu aldı! Sesimiz e, Denmark'teki gibi."
+tr,18-shanghai.arrive.01,Ne çok ışık! Shan'ın tuşu şimdi pençelerimde parlıyor.,Ne çok ışık! Shan'ın tuşu şimdi ipimde parlıyor.
+tr,18-shanghai.won.04,Harika! Uzun yürüyüşünüzde güvenli gidin.,Harika! Balonunuzla güvenli gidin.
+tr,20-oslo.arrive.01,Ben hızlıyım. Siz yavaşsınız. Otto'nun tuşu benim!,Ben hızlıyım. Balonunuz yavaş. Otto'nun tuşu benim!
+tr,20-oslo.arrive.02,Hey! Babam gayet iyi yürüyor.,Hey! Babamın balonu gayet iyi uçuyor.
+tr,20-oslo.arrive.03,"Teşekkürler, oğlum. Eski bacaklar, ama iyi bir kalp.","Teşekkürler, oğlum. Eski bir balon, ama iyi bir kalp."
+tr,23-prague.won.01,Kale tuşum! Onu pençelerimden düşürdün!,Kale tuşum! Mıknatısın onu çekip aldı!
+tr,24-hungary.key.01,"O pençelerde U tuşum var! Sesimiz u, cup'taki gibi.","O kabarcıkta U tuşum var! Sesimiz u, cup'taki gibi."
+tr,33-yemen.won.01,Kule tuşum! Pençelerimden fırladı!,Kule tuşum! Mıknatısın onu çekip aldı!
+tr,35-cook-islands.arrive.01,"Palmiye ağaçları, mavi su, ve pençelerimde Brook'un tuşu.","Palmiye ağaçları, mavi su, ve kancamda Brook'un tuşu."
+tr,35-cook-islands.won.04,"Harika! İyi yolculuklar denizde. Yani, yürürken dikkat!","Harika! İyi yolculuklar denizde. Yani, iyi uçuşlar!"
+tr,37-mawlamyine.arrive.01,"Parlak pagodalar, ve pençelerimde Zaw'ın parlak tuşu.","Parlak pagodalar, ve ağımda Zaw'ın parlak tuşu."
+tr,39-bangkok.arrive.01,Kalabalık bir şehir! Pong'un tuşunu kaptığımı kimse görmedi.,Kalabalık bir şehir! Kepçemin Pong'un tuşunu aldığını kimse görmedi.
+tr,39-bangkok.key.01,"Pençelerde sağ Shift var! Sesimiz ng, sing'deki gibi.","Kepçede sağ Shift var! Sesimiz ng, sing'deki gibi."
+vi,opening.film.17,Đi sát bố. Chúng ta còn phải đi bộ rất xa.,Ở sát bố. Chúng ta còn phải bay rất xa bằng khinh khí cầu.
+vi,start.home.25,Vậy đi thôi. Trạm đầu tiên của chúng ta là Pháp.,Vậy đi thôi. Trạm đầu tiên của khinh khí cầu là Pháp.
+vi,01-france.arrive.03,"Nó bay được, còn chúng ta thì đi bộ. Nhưng chúng ta không bao giờ bỏ cuộc.","Nó bay được, còn chúng ta thì đi theo bằng khinh khí cầu. Nhưng chúng ta không bao giờ bỏ cuộc."
+vi,02-amsterdam.key.01,"Những vuốt đó đã cướp phím A của tôi! Lắng nghe âm a trong Amsterdam, như trong cat.","Sợi dây đó đã cướp phím A của tôi! Lắng nghe âm a trong Amsterdam, như trong cat."
+vi,03-taiwan.arrive.01,Được rồi! Tôi bay. Các bạn đi bộ. Tôi thắng!,Được rồi! Tôi bay. Khinh khí cầu của các bạn chậm. Tôi thắng!
+vi,03-taiwan.won.01,Tia lửa! Cậu bẩy vuốt của tôi ra! Không công bằng!,Tia lửa! Nam châm của cậu kéo phím của tôi đi rồi! Không công bằng!
+vi,05-japan.won.01,Không thể nào! Vuốt tôi trống không! Trống!,Không thể nào! Khoang chứa của tôi trống không! Trống!
+vi,14-denmark.key.01,"Những móng vuốt ấy lấy mất phím E của tôi! Âm của mình là e, như trong Denmark.","Miếng dính đó lấy mất phím E của tôi! Âm của mình là e, như trong Denmark."
+vi,18-shanghai.arrive.01,Nhiều đèn quá! Phím của Shan đang sáng trong móng vuốt của tôi.,Nhiều đèn quá! Phím của Shan đang sáng trên sợi dây của tôi.
+vi,18-shanghai.won.04,Tuyệt! Đi đường dài an toàn nhé.,Tuyệt! Đi khinh khí cầu an toàn nhé.
+vi,20-oslo.arrive.01,Tôi nhanh. Các bạn chậm. Phím của Otto là của tôi!,Tôi nhanh. Khinh khí cầu của các bạn chậm. Phím của Otto là của tôi!
+vi,20-oslo.arrive.02,Này! Bố con đi bộ ổn mà.,Này! Khinh khí cầu của bố bay ổn mà.
+vi,20-oslo.arrive.03,"Cảm ơn, con. Chân già, nhưng trái tim tốt.","Cảm ơn, con. Khinh khí cầu cũ, nhưng trái tim tốt."
+vi,23-prague.won.01,Phím lâu đài của tôi! Bạn đánh nó ra khỏi móng vuốt tôi!,Phím lâu đài của tôi! Nam châm của bạn kéo nó đi rồi!
+vi,24-hungary.key.01,"Những móng vuốt ấy đang giữ phím U của tôi! Âm của mình là u, như trong cup.","Cái bong bóng đó đang giữ phím U của tôi! Âm của mình là u, như trong cup."
+vi,33-yemen.won.01,Phím tháp của tôi! Bị đánh bật khỏi vuốt!,Phím tháp của tôi! Nam châm của bạn kéo nó đi rồi!
+vi,35-cook-islands.arrive.01,"Cây cọ, nước xanh, và phím của Brook trong vuốt tôi.","Cây cọ, nước xanh, và phím của Brook trên móc của tôi."
+vi,35-cook-islands.won.04,"Tuyệt vời! Đi biển an toàn. Ý tôi là, đi bộ an toàn!","Tuyệt vời! Đi biển an toàn. Ý tôi là, bay an toàn!"
+vi,37-mawlamyine.arrive.01,"Những ngôi chùa bóng loáng, và phím bóng loáng của Zaw trong vuốt tôi.","Những ngôi chùa bóng loáng, và phím bóng loáng của Zaw trong lưới của tôi."
+vi,39-bangkok.arrive.01,Thành phố bận rộn! Không ai thấy tôi chộp phím của Pong.,Thành phố bận rộn! Không ai thấy cái muỗng xúc của tôi lấy phím của Pong.
+vi,39-bangkok.key.01,"Vuốt đang giữ Shift phải! Âm của mình là ng, như trong sing.","Cái muỗng xúc đang giữ Shift phải! Âm của mình là ng, như trong sing."
+zh-Hans,opening.film.17,挨着我走。我们还有很长的路要走。,挨着我。我们还要坐热气球飞很远。
+zh-Hans,start.home.25,那就走吧。我们第一站是法国。,那就走吧。热气球的第一站是法国。
+zh-Hans,01-france.arrive.03,它会飞，我们靠走。可我们绝不放弃。,它会飞，我们坐热气球跟着。可我们绝不放弃。
+zh-Hans,02-amsterdam.key.01,那些爪子抢走了我的 A 键！听听 Amsterdam 里的 a，跟 cat 里的一样。,那根绳子抢走了我的 A 键！听听 Amsterdam 里的 a，跟 cat 里的一样。
+zh-Hans,03-taiwan.arrive.01,到手了！我飞。你们走。我赢了！,到手了！我飞。你们的热气球太慢。我赢了！
+zh-Hans,03-taiwan.won.01,冒火星了！你把我的爪子撬开了！这不公平！,冒火星了！你的磁铁把我的键吸走了！这不公平！
+zh-Hans,05-japan.won.01,不可能！我的爪子是空的！空的！,不可能！我的货舱是空的！空的！
+zh-Hans,14-denmark.key.01,那些爪子把我的 E 键拿走了！我们的音是 e，像在 Denmark 里一样。,那块黏黏的垫子把我的 E 键拿走了！我们的音是 e，像在 Denmark 里一样。
+zh-Hans,18-shanghai.arrive.01,好多灯啊！Shan 的键现在在我的爪子里发着光。,好多灯啊！Shan 的键现在在我的绳子上发着光。
+zh-Hans,18-shanghai.won.04,太棒了！走远路，一路平安。,太棒了！坐热气球，一路平安。
+zh-Hans,20-oslo.arrive.01,我很快。你们很慢。Otto 的键是我的了！,我很快。你们的热气球很慢。Otto 的键是我的了！
+zh-Hans,20-oslo.arrive.02,嘿！我爸爸走得好好的。,嘿！爸爸的热气球飞得好好的。
+zh-Hans,20-oslo.arrive.03,谢谢你，儿子。腿是老了，可心还好。,谢谢你，儿子。热气球是旧了，可心还好。
+zh-Hans,23-prague.won.01,我的城堡键！你把它从我爪子里打掉了！,我的城堡键！你的磁铁把它吸走了！
+zh-Hans,24-hungary.key.01,那些爪子拿着我的 U 键！我们的音是 u，像在 cup 里一样。,那个泡泡里有我的 U 键！我们的音是 u，像在 cup 里一样。
+zh-Hans,33-yemen.won.01,我的塔键！直接从我的爪子里被打掉了！,我的塔键！你的磁铁把它吸走了！
+zh-Hans,35-cook-islands.arrive.01,棕榈树，蓝色的水，还有 Brook 的键在我爪子里。,棕榈树，蓝色的水，还有 Brook 的键挂在我的钩子上。
+zh-Hans,35-cook-islands.won.04,太好了！航行平安。我是说，走路平安！,太好了！航行平安。我是说，飞行平安！
+zh-Hans,37-mawlamyine.arrive.01,闪亮的佛塔，还有 Zaw 那把闪亮的键在我爪子里。,闪亮的佛塔，还有 Zaw 那把闪亮的键在我网里。
+zh-Hans,39-bangkok.arrive.01,好忙的城市！谁都没看见我抓走 Pong 的键。,好忙的城市！谁都没看见我的勺子拿走 Pong 的键。
+zh-Hans,39-bangkok.key.01,爪子拿走了右边的 Shift！我们的音是 ng，像在 sing 里一样。,勺子拿走了右边的 Shift！我们的音是 ng，像在 sing 里一样。

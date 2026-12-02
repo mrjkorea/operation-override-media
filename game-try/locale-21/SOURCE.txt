@@ -1,0 +1,3 @@
+Base: /workspace/oo-story-pr2 (story PR2 extract, source SHA 377e03d). Only the 21 changed story line values edited in 15 main locale files. Not published, not committed.
+
+18:10 KST Override Assistant reviewed all 21 x 15. Fixed 5 leftover wording problems: zh-Hans opening.film.17 (removed 走 walk); vi opening.film.17 (Đi sát → Ở sát); hi 01-france.arrive.03 (पीछे चलते = walk → पीछा करते); hi 05-japan.won.01 (पकड़ = grip → डिब्बा); ar 05-japan.won.01 (فارغة → فارغ to agree with مخزن). Scoop ladle words (ko 국자, hi करछी, zh 勺子) left, they still mean a scooping tool. Not published, not committed.
